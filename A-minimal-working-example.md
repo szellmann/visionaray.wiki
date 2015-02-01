@@ -1,3 +1,5 @@
+> **Note that the current version of Visionaray is an early preview. At this stage, the framework, including the API, are likely to undergo frequent changes.**
+
 The following block of code extends the "Hello World" example shown [before](Home) to a minimal working example that can be compiled and run. However, the example does nothing useful in particular but to initialize an array of floating points with 40,000 times the value "1.0".
 
 ```C++
