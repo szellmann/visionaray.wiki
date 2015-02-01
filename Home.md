@@ -9,7 +9,7 @@ Kernels describe the control flow of a single ray or a _packet_ of rays (i.e. a 
 The following block of code shows what a "Hello World" Visionaray application looks like.
 
 ```C++
-// Visionaray's main namespace
+// Visionaray's main namespace.
 using namespace visionaray;
 
 // Define some convenience types.
