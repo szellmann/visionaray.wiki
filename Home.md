@@ -6,7 +6,7 @@ The basic building blocks of a Visionaray application are _kernels_ and _schedul
 
 Kernels describe the control flow of a single ray or a _packet_ of rays (i.e. a group of rays that form a logical group to exploit memory coherence). Schedulers _execute_ kernels e.g. on a CPU using multi-threading or on a GPU using a compute SDK like NVIDIA CUDA.
 
-The following block of code shows how a "Hello World" Visionaray application looks like.
+The following block of code shows what a "Hello World" Visionaray application looks like.
 
 ```C++
 // Define some convenience types.
