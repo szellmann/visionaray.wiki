@@ -17,7 +17,8 @@ typedef basic_ray<float>       ray_type;
 typedef simple_sched<ray_type> sched_type;
 typedef vector<4, float>       color_type;
 
-// Scheduler instance, probably a class member in a real-world example.
+// Scheduler instance, probably a class member
+// in a real-world example.
 sched_type sched;
 sched_params<color_type> sparams
 {
@@ -25,8 +26,9 @@ sched_params<color_type> sparams
     render_target
 };
 
-// In this example, the kernel is passed to the scheduler as a lambda.
-// It specifies the code path that a single ray or a ray packet executes.
+// In this example, the kernel is passed to the
+// scheduler as a lambda. It specifies the code
+// path that a single ray or a ray packet executes.
 sched.frame([=](ray_type r) -> color_type
 {
     return color_type(1.0, 1.0, 1.0, 1.0);
