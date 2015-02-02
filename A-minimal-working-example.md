@@ -9,8 +9,8 @@ The following block of code extends the "Hello World" example shown [before](Hom
 
 int main()
 {
-// 1.)
 
+// 1.)
     // Visionaray's main namespace.
     using namespace visionaray;
 
