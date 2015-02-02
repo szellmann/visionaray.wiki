@@ -19,7 +19,7 @@ int main()
     typedef simple_sched<ray_type> sched_type;
     typedef vector<4, float>       color_type;
 
-// 2.
+// 2.)
     int w = 100;
     int h = 100;
 
@@ -39,7 +39,7 @@ int main()
         0.001f, 1000.0f
     );
 
-// 3.
+// 3.)
     // The CPU buffer render target provides storage
     // for the color buffer and depth buffer.
     cpu_buffer_rt render_target
@@ -49,7 +49,7 @@ int main()
     );
     render_target.resize(100, 100);
 
-// 4.
+// 4.)
     // Scheduler instance, probably a class member
     // in a real-world example.
     sched_type sched;
@@ -59,7 +59,7 @@ int main()
         &render_target
     };
 
-// 5.
+// 5.)
     // In this example, the kernel is passed to the
     // scheduler as a lambda. It specifies the code
     // path that a single ray or a ray packet executes.
