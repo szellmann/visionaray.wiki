@@ -53,10 +53,10 @@ int main()
     // Scheduler instance, probably a class member
     // in a real-world example.
     sched_type sched;
-    sched_params<color_type> sparams
+    sched_params<cpu_buffer_rt> sparams
     {
         cam,
-        &render_target
+        render_target
     };
 
 // 5.)
