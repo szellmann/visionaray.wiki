@@ -20,7 +20,7 @@ typedef vector<4, float>       color_type;
 // Scheduler instance, probably a class member
 // in a real-world example.
 sched_type sched;
-sched_params<color_type> sparams
+sched_params<decl_type(render_target)> sparams
 {
     camera,
     render_target
