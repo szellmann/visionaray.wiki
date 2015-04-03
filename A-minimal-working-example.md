@@ -23,7 +23,7 @@ int main()
     int w = 100;
     int h = 100;
 
-    // A sipmle pinhole camera.
+    // A simple pinhole camera.
     camera cam;
     cam.set_viewport(0, 0, w, h);
     float aspect = w / static_cast<float>(h);
