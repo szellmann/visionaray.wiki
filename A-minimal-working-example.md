@@ -76,7 +76,7 @@ Code Section 1.) defines some shortcuts to types from namespace ```visionaray```
 - ```basic_ray<T>``` contains ```vector<3, T>```'s ```ori``` and ```dir``` which denote the ray's origin position and direction vector, respectively.
 - ```simple_sched<R>``` is the most basic ray scheduler, it iterates over the whole viewport in scanlines using a single CPU thread and outputs the ray tracing result to a 2-d array of pixels.
 
-Code Section 2.) shows how to creat a ```visionaray::camera``` object, which provides a simple pinhole camera. The projective camera matrix is setup just like in OpenGL by calling the ```set_viewport``` function and the ```perspective``` function of the camera object with self-explanatory parameters.
+Code Section 2.) shows how to create a ```visionaray::camera``` object, which provides a simple pinhole camera. The projective camera matrix is set up just like in OpenGL by calling the ```set_viewport``` function and the ```perspective``` function of the camera object with self-explanatory parameters.
 
 Code Section 3.) shows how to allocate storage for the color buffer and the depth buffer. Visionaray provides numerous render targets that wrap different types of memory.
 
