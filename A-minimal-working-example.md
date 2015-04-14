@@ -4,7 +4,7 @@ The following block of code extends the "Hello World" example shown [before](Hom
 
 ```C++
 #include <visionaray/camera.h>
-#include <visionaray/render_target.h>
+#include <visionaray/cpu_buffer_rt.h>
 #include <visionaray/scheduler.h>
 
 int main()
@@ -42,22 +42,18 @@ int main()
 // 3.)
     // The CPU buffer render target provides storage
     // for the color buffer and depth buffer.
-    cpu_buffer_rt render_target
-    (
-        visionaray::PF_RGBA32F,
-        visionaray::PF_UNSPECIFIED
-    );
+    cpu_buffer_rt<PF_RGBA32F, PF_UNSPECIFIED> render_target;
     render_target.resize(100, 100);
 
 // 4.)
     // Scheduler instance, probably a class member
     // in a real-world example.
     sched_type sched;
-    sched_params<cpu_buffer_rt> sparams
-    {
+    auto sparams = make_sched_params<pixel_sampler::uniform_type>
+    (
         cam,
         render_target
-    };
+    );
 
 // 5.)
     // In this example, the kernel is passed to the
