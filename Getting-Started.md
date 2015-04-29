@@ -1,3 +1,102 @@
-**Content of this page:** Instructions on how to obtain and build Visionaray.
+**Content of this page:** Instructions on how to obtain, build, and use Visionaray.
 
 > **Note that the current version of Visionaray is an early preview. At this stage, the framework, including the API, are likely to undergo frequent changes.**
+
+Setting up Build Requirements
+-----------------------------
+
+### Ubuntu Linux
+All build dependencies for Ubuntu Linux 14.04 64-bit can be installed via aptitude. The following command installs the tools and libraries that are necessary to build Visionaray:
+
+```Shell
+sudo apt-get install git build-essential cmake libboost-all-dev libglew-dev freeglut3-dev
+```
+
+Setting up the build requirements on other Linux distributions should work quite similar but is tested less often. Please make sure to have a fairly new version of the GNU compiler. Version 4.8.2 that ships with Ubuntu 14.04 64-bit is known to work, while version 4.6 that ships with older Ubuntu versions does not work.
+
+### Mac OS X 10.10 with Homebrew
+Under Mac OS X 10.10, you need to install Xcode from the Mac App Store. You will also need the Xcode command line tools, which need to be installed separately. To do so, with Xcode properly installed, open a terminal and type:
+
+```Shell
+gcc
+```
+If the command line tools are not yet installed, a dialog will guide you through the installation. Otherwise, the gcc command will terminate with an error message, which can safely be ignored.
+
+All additional dependencies can be installed via [homebrew](http://brew.sh/). You can use the following command:
+
+```Shell
+brew install git cmake boost glew
+```
+
+The Visionaray viewer application uses the GLUT library to create an OpenGL window. Under Mac OS X, it is just fine to use the framework version that ships with Xcode.
+
+### Microsoft Windows
+> We are still working on this, so please check back soon.
+
+Getting Visionaray
+------------------
+To get a copy of Visionaray, clone from the public git repository. The Visionaray viewer application uses the [CmdLine](https://github.com/abolz/CmdLine) library for command line parsing. CmdLine is integrated as a git submodule, so make sure to also initialize the git submodules. This can be achieved using the following commands:
+
+```Shell
+git clone https://github.com/szellmann/visionaray.git
+cd visionaray
+git submodule update --init --recursive
+```
+
+Building Visionaray
+-------------------
+
+### Linux and Mac OS X
+Building Visionaray should work pretty similar under both Linux and Mac OS X. We recommend building Visionaray on a command line. In general, building with Xcode (by throwing in a "-G Xcode" as a cmake argument) should work, but is rarely tested and thus not recommended.
+
+On a command line, if necessary, switch to the directory you just cloned Visionaray to, and create a directory for an out-of-source build. Then invoke cmake from in there. Cmake will generate a Makefile in the build directory, which can be processed by the make command.
+
+```Shell
+cd visionaray
+mkdir build
+
+cd build
+
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS="-std=c++11 -msse4.1"
+make
+```
+
+Note the additional arguments to the cmake command. Visionaray requires building with C++-11 enabled. When built without optimizations (e.g. CMAKE_BUILD_TYPE empty - this is the default - or "Debug"), compilers will typically (amongst others) perform no inlining, which will have a severe performance impact. You also have to specify an architecture flag to the compiler, so that it can optimize for a certain instruction set architecture (ISA). On modern architectures, "-mavx2", "-mavx", or "-msse4.1" are adequate choices. For a list of ISAs supported by your computer, under Linux you can e.g. inspect "/proc/cpuinfo". "-msse4.1" should be available on most Intel CPUs from 2010 or newer. We do not recommend to use an older CPU, nor do we test or optimize for older architectures.
+
+### Microsoft Windows
+
+> We are still working on this, so please check back soon.
+
+### <a name="build-cuda"></a>Building with NVIDIA CUDA support
+
+> We are still working on this, so please check back soon.
+
+Using Visionaray
+----------------
+
+### ... as a C++ library
+
+Visionaray is primarily meant to be used as a ray tracing library and framework for developers. Doing so is documented in the [Developer Guide](Developer-guide).
+
+### ... as a rudimentary wavefront obj viewer
+
+Visionaray comes with a rudimentary wavefront obj viewer that can do ray casting, ray tracing, and path tracing. The viewer application is primarily meant for development and debugging, so please have this in mind when you use it for anything special. From your "build" directory, you can invoke it as follows:
+
+```Shell
+src/viewer/viewer <filename.obj>
+```
+
+where filename.obj is a wavefront obj 3-D file containing geometry that is made up of polygons. For a complete list of command line arguments, please refer to the help dialog of the viewer application.
+
+The viewer supports several keyboard shortcuts, which unfortunately are not that well documented or prominently advertised in the application yet:
+
+* **Key-1**: Switch to **ray casting** algorithm (default).
+* **Key-2**: Switch to **ray tracing** algorithm.
+* **Key-3**: Switch to **path tracing** algorithm.
+* **Key-m**: **Switch** between **CPU** mode and **GPU** mode (must be [compiled with CUDA](#build-cuda)).
+* **Key-u**: **Store** the current **camera** in the working directory (visionaray-camera.txt). Careful, old cameras are overwritten.
+* **Key-v**: **Load** the file "visionaray-camera.txt" from the current working directory, if it exists, and adjust the **camera** accordingly.
+
+### ... as an OpenCOVER plugin
+
+> We are still working on this, so please check back soon.
