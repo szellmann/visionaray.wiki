@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Getting Started](Getting-started)
-* [A minimal working example](A-minimal-working-example)
+* [A Minimal Working Example](A-minimal-working-example)
 * [Developer Guide](Developer-guide)
   * [Scheduler Concept](Scheduler-concept)
   * [Kernel Concept](Kernel-concept)
