@@ -43,8 +43,8 @@ cd visionaray
 git submodule update --init --recursive
 ```
 
-Building Visionaray
--------------------
+Building and Installing Visionaray
+----------------------------------
 
 ### Linux and Mac OS X
 Building Visionaray should work pretty similar under both Linux and Mac OS X. We recommend building Visionaray on a command line. In general, building with Xcode (by throwing in a "-G Xcode" as a cmake argument) should work, but is rarely tested and thus not recommended.
@@ -59,9 +59,12 @@ cd build
 
 cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS="-std=c++11 -msse4.1"
 make
+make install
 ```
 
 Note the additional arguments to the cmake command. Visionaray requires building with C++-11 enabled. When built without optimizations (e.g. CMAKE_BUILD_TYPE empty - this is the default - or "Debug"), compilers will typically (amongst others) perform no inlining, which will have a severe performance impact. You also have to specify an architecture flag to the compiler, so that it can optimize for a certain instruction set architecture (ISA). On modern architectures, "-mavx2", "-mavx", or "-msse4.1" are adequate choices. For a list of ISAs supported by your computer, under Linux you can e.g. inspect "/proc/cpuinfo". "-msse4.1" should be available on most Intel CPUs from 2010 or newer. We do not recommend to use an older CPU, nor do we test or optimize for older architectures.
+
+By default, Visionaray is installed to /usr/local. You can influence this by setting the cmake variable CMAKE_INSTALL_PREFIX appropriately (e.g. by appending -DCMAKE_INSTALL_PREFIX=path_to_install_dir to the cmake command from above).
 
 ### Microsoft Windows
 
@@ -80,10 +83,10 @@ Visionaray is primarily meant to be used as a ray tracing library and framework 
 
 ### ... as a rudimentary wavefront obj viewer
 
-Visionaray comes with a rudimentary wavefront obj viewer that can do ray casting, ray tracing, and path tracing. The viewer application is primarily meant for development and debugging, so please have this in mind when you use it for anything special. From your "build" directory, you can invoke it as follows:
+Visionaray comes with a rudimentary wavefront obj viewer that can do ray casting, ray tracing, and path tracing. The viewer application is primarily meant for development and debugging, so please have this in mind when you use it for anything special. Make sure that the directory where the Visionaray executables are installed to (default: /usr/local/bin) is appended to the PATH environment variable. Then you can invoke the viewer as follows:
 
 ```Shell
-src/viewer/viewer <filename.obj>
+vsnray-viewer <filename.obj>
 ```
 
 where filename.obj is a wavefront obj 3-D file containing geometry that is made up of polygons. For a complete list of command line arguments, please refer to the help dialog of the viewer application.
