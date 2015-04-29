@@ -94,7 +94,7 @@ The viewer supports several keyboard shortcuts, which unfortunately are not that
 * **Key-2**: Switch to **ray tracing** algorithm.
 * **Key-3**: Switch to **path tracing** algorithm.
 * **Key-m**: **Switch** between **CPU** mode and **GPU** mode (must be [compiled with CUDA](#build-cuda)).
-* **Key-u**: **Store** the current **camera** in the working directory (visionaray-camera.txt). Careful, old cameras are overwritten.
+* **Key-u**: **Store** the current **camera** in the working directory (visionaray-camera.txt). Be **careful**, **old** cameras are **overwritten**.
 * **Key-v**: **Load** the file "visionaray-camera.txt" from the current working directory, if it exists, and adjust the **camera** accordingly.
 
 ### ... as an OpenCOVER plugin
