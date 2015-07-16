@@ -99,6 +99,7 @@ The viewer supports several keyboard shortcuts, which unfortunately are not that
 * **Key-m**: **Switch** between **CPU** mode and **GPU** mode (must be [compiled with CUDA](#build-cuda)).
 * **Key-u**: **Store** the current **camera** in the working directory (visionaray-camera.txt). Be **careful**, **old** cameras are **overwritten**.
 * **Key-v**: **Load** the file "visionaray-camera.txt" from the current working directory, if it exists, and adjust the **camera** accordingly.
+* **Key-F5**: Toggle *full screen* mode.
 
 ### ... as an OpenCOVER plugin
 
