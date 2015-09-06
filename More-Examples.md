@@ -27,7 +27,7 @@
         <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/volume">Source Code</a></li>
         <li><a href="https://medium.com/@stefanzellmann/writing-a-volume-renderer-with-c-11-and-visionaray-2e8f94cd4492">Tutorial on medium.com</a></li>
         <li>Shows how to write a custom ray marching kernel.</li>
-        <li>Demonstrates the use of the built-in 1-D and 3-D texture types.</li>
+        <li>Demonstrates using the built-in 1-D and 3-D texture types.</li>
        </ul>
     </td>
   </tr>
