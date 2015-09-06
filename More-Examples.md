@@ -5,7 +5,7 @@
 
 <table border="0">
   <tr>
-    <td width=300>
+    <td width=280>
 <img src="https://github.com/szellmann/visionaray/wiki/img/ao-example.png" alt="Ambient occlusion example" width="256" height="256" />
     </td>
     <td valign="top">
@@ -18,7 +18,7 @@
     </td>
   </tr>
   <tr>
-    <td width=300>
+    <td width=280>
 <img src="https://github.com/szellmann/visionaray/wiki/img/volume-example.png" alt="Volume rendering example" width="256" height="256" />
     </td>
     <td valign="top">
@@ -32,7 +32,7 @@
     </td>
   </tr>
   <tr>
-    <td width=300>
+    <td width=280>
 <img src="https://github.com/szellmann/visionaray/wiki/img/intersector-example.png" alt="Custom intersector example" width="256" height="256" />
     </td>
     <td valign="top">
@@ -45,7 +45,7 @@
     </td>
   </tr>
   <tr>
-    <td width=300>
+    <td width=280>
 <img src="https://github.com/szellmann/visionaray/wiki/img/generic-primitive-example.png" alt="Generic primitive example" width="256" height="256" />
     </td>
     <td valign="top">
