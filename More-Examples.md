@@ -25,7 +25,7 @@
       <b>Volume Rendering Example</b>
       <ul>
         <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/volume">Source Code</a></li>
-        <li><a href="https://medium.com/@stefanzellmann/writing-a-volume-renderer-with-c-11-and-visionaray-2e8f94cd4492">Story on medium.com</a></li>
+        <li><a href="https://medium.com/@stefanzellmann/writing-a-volume-renderer-with-c-11-and-visionaray-2e8f94cd4492">Tutorial on medium.com</a></li>
         <li>Shows how to write a custom ray marching kernel.</li>
         <li>Demonstrates the use of the built-in 1-D and 3-D texture types.</li>
        </ul>
@@ -39,7 +39,7 @@
       <b>Custom Intersector Example</b>
       <ul>
         <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/intersector">Source Code</a></li>
-        <li><a href="https://medium.com/@stefanzellmann/custom-ray-intersectors-with-visionaray-b8754a9153e3">Story on medium.com</a></li>
+        <li><a href="https://medium.com/@stefanzellmann/custom-ray-intersectors-with-visionaray-b8754a9153e3">Tutorial on medium.com</a></li>
         <li>Shows how to customize built-in intersect() functions with "intersectors".</li>
        </ul>
     </td>
