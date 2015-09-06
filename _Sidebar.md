@@ -6,3 +6,4 @@
   * [Kernel Concept](Kernel-concept)
   * [Built-in Schedulers and Kernels](Built-in-schedulers-and-kernels)
   * [Ray Packet Concept](Ray-packet-concept)
+  * [Customization Points](Customization-points)
