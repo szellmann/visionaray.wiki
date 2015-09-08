@@ -52,7 +52,7 @@
       <b>Generic Primitive Example</b>
       <ul>
         <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/generic_primitive">Source Code</a></li>
-        <li>Demonstrates the use of Visionaray's "generic primitive" helper type to accomplishes memory efficient handling of multiple primitive types.</li>
+        <li>Demonstrates the use of Visionaray's "generic primitive" helper type to accomplish memory efficient handling of multiple primitive types.</li>
         <li>A simple dynamic scene example.</li>
         <li>Uses the built-in "Whitted" ray tracing kernel.</li>
        </ul>
