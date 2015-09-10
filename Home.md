@@ -36,4 +36,4 @@ sched.frame([=](ray_type r) -> color_type
 sparams);
 ```
 
-The way that a kernel is executed depends on the way the specific scheduler instance is implemented. Visionaray comes with a basic set of schedulers that execute kernels on a 2-d uniform grid and store their results in a storage region that corresponds to or imitates a frame buffer. In case that the builtin schedulers are not sufficient for her needs, the user can easily write custom schedulers that extend the functionality of Visionaray. Visionaray also comes with a set of predefined kernels for some of the most common ray tracing algorithms.
+The way that a kernel is executed depends on the way the specific scheduler instance is implemented. Visionaray comes with a basic set of schedulers that execute kernels on a 2-D uniform grid and store their results in a storage region that corresponds to or imitates a frame buffer. In case that the builtin schedulers are not sufficient for her needs, the user can easily write custom schedulers that extend the functionality of Visionaray. Visionaray also comes with a set of predefined kernels for some of the most common ray tracing algorithms.
