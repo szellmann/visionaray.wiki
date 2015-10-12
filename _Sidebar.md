@@ -8,7 +8,7 @@
   * [Built-in Schedulers and Kernels](Built-in-schedulers-and-kernels)
   * [Ray Packet Concept](Ray-packet-concept)
   * [Customization Points](Customization-points)
-    * [intersect()](Intersect)
+    * [intersect()](intersect())
     * hit_record
     * [update_if() and is_closer()](update-if)
     * basic_intersector
