@@ -7,6 +7,7 @@
   * [Kernel Concept](Kernel-concept)
   * [Built-in Schedulers and Kernels](Built-in-schedulers-and-kernels)
   * [Ray Packet Concept](Ray-packet-concept)
+    * [Packet Intrinsics](Packet-intrinsics)
   * [Customization Points](Customization-points)
     * [intersect()](intersect())
     * hit_record
