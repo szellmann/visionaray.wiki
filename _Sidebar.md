@@ -9,8 +9,8 @@
   * [Ray Packet Concept](Ray-packet-concept)
   * [Customization Points](Customization-points)
     * [intersect()](intersect)
-    * [hit_record](hit-record)
+    * hit_record
     * [update_if() and is_closer()](update-if)
-    * [basic_intersector](basic-intersector)
-    * [get_normal()](get-normal)
-    * [get_tex_coord()](get-tex-coord)
+    * basic_intersector
+    * get_normal()
+    * get_tex_coord()
