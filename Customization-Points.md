@@ -2,7 +2,7 @@
 
 > **Note that the current version of Visionaray is an early preview. At this stage, the framework, including the API, are likely to undergo frequent changes.**
 
-Visionaray's core functionality is designed based on the concepts of generic programming. Basic operations are implemented so that they are valid for a variety of data types. Visionaray provides implementations for a few data types that are assumed to be most commonly used, and that are optimized for good runtime performance.
+Visionaray's core functionality is designed based on the concepts of generic programming. Basic operations are implemented so that they are valid for a variety of data types. Visionaray provides implementations for a few data types that are assumed to be most commonly used, and that are optimized for high runtime performance.
 
 Customization points serve as a means for the user to implement functionality such as user-defined geometric primitives or materials, intercepting traversal and intersection routines, or deriving surface properties such as texture coordinates or normal vectors.
 
