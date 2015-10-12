@@ -13,5 +13,5 @@ Customization points for user-defined primitives:
 * hit_record
 
 Customization points to intercept existing traversal and intersection routines:
-* [update_if() and is_closer()](update-if)
+* [update_if() and is_closer()](update_if()-and-is_closer())
 * basic_intersector
