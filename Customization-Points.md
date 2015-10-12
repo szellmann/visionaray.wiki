@@ -9,7 +9,7 @@ Customization points serve as a means for the user to implement functionality su
 The following list gives an overview of classes and functions that are customization points that are intended to be specialized by the user.
 
 Customization points for user-defined primitives:
-* [intersect()](intersect)
+* [intersect()](intersect())
 * hit_record
 
 Customization points to intercept existing traversal and intersection routines:
