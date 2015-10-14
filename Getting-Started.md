@@ -9,7 +9,7 @@ Setting up Build Requirements
 All build dependencies for Ubuntu Linux 14.04 64-bit can be installed via aptitude. The following command installs the tools and libraries that are necessary to build Visionaray:
 
 ```Shell
-sudo apt-get install git build-essential cmake libboost-all-dev libglew-dev freeglut3-dev
+sudo apt-get install git build-essential cmake libboost-all-dev libglew-dev libxi-dev libxmu-dev freeglut3-dev
 ```
 
 Setting up the build requirements on other Linux distributions should work quite similar but is tested less often. Please make sure to have a fairly new version of the GNU compiler. Version 4.8.2 that ships with Ubuntu 14.04 64-bit is known to work, while version 4.6 that ships with older Ubuntu versions does not work.
