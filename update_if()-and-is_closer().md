@@ -1,4 +1,4 @@
-**Content of this page:** `update_if() and is_closer()` customization points to control behavior of traversal routines.
+**Content of this page:** `update_if()` and `is_closer()` customization points to control behavior of traversal routines.
 
 > **Note that the current version of Visionaray is an early preview. At this stage, the framework, including the API, are likely to undergo frequent changes.**
 
