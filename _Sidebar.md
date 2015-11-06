@@ -7,6 +7,10 @@
   * [Built-in Schedulers and Kernels](Built-in-schedulers-and-kernels)
   * [Ray Packet Concept](Ray-packet-concept)
     * [Packet Intrinsics](Packet-intrinsics)
+  * [Built-in Utilities](Built-in-utilities)
+    * [Geometric Primitives](Geometric-primitives)
+    * [Acceleration Data Structures and Traversal](Acceleration-data-structures-and-traversal)
+    * [Texture Objects and Texture Intrinsics](Texture-objects-and-texture-intrinsics)
   * [Customization Points](Customization-points)
     * [intersect()](intersect())
     * hit_record
