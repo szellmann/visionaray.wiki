@@ -2,7 +2,7 @@
 
 > **Note that the current version of Visionaray is an early preview. At this stage, the framework, including the API, are likely to undergo frequent changes.**
 
-The example programs are intended to demonstrate how to use the Visionaray API. When compiling Visionaray from source, building the example programs is disabled by default. In order to build the examples along with Visionaray, from the build directory, pass ```-DVSNRAY_ENABLE_EXAMPLES=ON``` as an additional parameter to the ```cmake``` command. Alternatively, edit the variable ```VSNRAY_ENABLE_EXAMPLES``` in the file ```CMakeCache.txt``` with a text editor, or via ccmake or the CMake GUI. Now, when compiling Visionaray, the examples are built along with the rest of the library.
+The example programs are intended to demonstrate how to use the Visionaray API. When compiling Visionaray from source, building the example programs is disabled by default. In order to build the examples along with Visionaray, from the build directory, pass ```-DVSNRAY_ENABLE_EXAMPLES=ON``` as an additional parameter to the cmake command. Alternatively, edit the variable ```VSNRAY_ENABLE_EXAMPLES``` in the file ```CMakeCache.txt``` with a text editor, or via ccmake or the CMake GUI. Now, when compiling Visionaray, the examples are built along with the rest of the library.
 
 
 <table border="0">
