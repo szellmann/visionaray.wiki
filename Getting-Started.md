@@ -43,8 +43,8 @@ cd visionaray
 git submodule update --init --recursive
 ```
 
-Building and Installing Visionaray
-----------------------------------
+<a name="build-visionaray">Building and Installing Visionaray
+-------------------------------------------------------------
 
 ### Linux and Mac OS X
 Building Visionaray should work pretty similar under both Linux and Mac OS X. We recommend building Visionaray on a command line. In general, building with Xcode (by throwing in a "-G Xcode" as a cmake argument) should work, but is rarely tested and thus not recommended.
