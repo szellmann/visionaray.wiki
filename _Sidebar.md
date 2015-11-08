@@ -2,6 +2,7 @@
 * [Getting Started](Getting-started)
 * [A Minimal Working Example](A-minimal-working-example)
 * [More Examples](More-examples)
+* [Troubleshooting](Troubleshooting)
 * [Developer Guide](Developer-guide)
   * [Scheduler and Kernel Concept](Scheduler-and-kernel-concept)
   * [Built-in Schedulers and Kernels](Built-in-schedulers-and-kernels)
