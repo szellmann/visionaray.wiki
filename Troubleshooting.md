@@ -1,0 +1,38 @@
+**Content of this page:** A list with known errors and complications, and suggestions how to solve those.
+
+> **Note that the current version of Visionaray is an early preview. At this stage, the framework, including the API, are likely to undergo frequent changes.**
+
+Problems building Visionaray from source
+----------------------------------------
+
+### Compilation errors from gcc/clang
+
+Q: When building Visionaray from source as described in the [Getting Started Guide](Getting-started), compilation breaks with errors like:
+```
+warning: variadic templates only available with -std=c++11 or -std=gnu++11 [enabled by default]
+...
+error: expected ',' or '...' before '&&' token
+...
+error: parameter packs not expanded with '...'
+```
+
+or 
+
+```
+warning: variadic templates are a C++11 extension [-Wc++11-extensions]
+...
+warning: rvalue references are a C++11 extension [-Wc++11-extensions]
+...
+error: 'auto' not allowed in function return type
+```
+A: Enable support for C++-11 compilation by appending ```-std=c++11``` to the cmake variable ```CMAKE_CXX_FLAGS``` in the file ```CMakeCache.txt``` in the build directory.
+
+### Compilation errors from NVIDIA nvcc
+
+Q: When building Visionaray from source, the nvcc compiler issues error messages like:
+```
+/usr/local/cuda/include/host_defines.h(224): error: expected a ";
+...
+error: identifier "nullptr" is undefined
+```
+A: CMake probably detected a local NVIDIA CUDA installation. NVIDIA CUDA builds are enabled by default. Either disable NVIDIA CUDA builds by adjusting the cmake variable ```VSNRAY_ENABLE_CUDA``` in the file ```CMakeCache.txt``` in the build directory, or pass compiler flags to nvcc to compile in C++-11 mode. For more information on this, see the [Building with NVIDIA CUDA support section](Getting-started#build-cuda) in the [Getting Started Guide](Getting-started).
