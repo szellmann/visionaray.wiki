@@ -1,4 +1,4 @@
-**Content of this page:** A list with known errors and complications, and suggestions how to solve those.
+**Content of this page:** A list with known errors and complications, and suggestions how to solve them.
 
 > **Note that the current version of Visionaray is an early preview. At this stage, the framework, including the API, are likely to undergo frequent changes.**
 
