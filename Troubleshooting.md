@@ -27,6 +27,19 @@ error: 'auto' not allowed in function return type
 ```
 **A:** Enable support for C++-11 compilation by appending ```-std=c++11``` to the cmake variable ```CMAKE_CXX_FLAGS``` in the file ```CMakeCache.txt``` in the build directory.
 
+--
+
+**Q:** Compilation stops in file obj_loader.cpp, with errors similar to the following:
+```
+error: constexpr constructor never produces a constant expression [-Winvalid-constexpr]
+    (visionaray), face_index_t,
+
+boost/fusion/adapted/struct/define_struct.hpp:34:9: note: expanded from macro 'BOOST_FUSION_DEFINE_STRUCT'
+        NAME,
+```
+
+**A:** You can work around this error by defining the macro ```BOOST_NO_CXX11_CONSTEXPR ```, e.g. by appending the string ```-DBOOST_NO_CXX11_CONSTEXPR``` to the cake variable ```CMAKE_CXX_FLAGS``` in the file ```CMakeCache.txt``` in the build directory.
+
 ### Compilation errors from NVIDIA nvcc
 
 **Q:** When building Visionaray from source, the nvcc compiler issues error messages like:
