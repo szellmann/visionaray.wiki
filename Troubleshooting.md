@@ -38,7 +38,7 @@ boost/fusion/adapted/struct/define_struct.hpp:34:9: note: expanded from macro 'B
         NAME,
 ```
 
-**A:** You can work around this error by defining the macro ```BOOST_NO_CXX11_CONSTEXPR ```, e.g. by appending the string ```-DBOOST_NO_CXX11_CONSTEXPR``` to the cake variable ```CMAKE_CXX_FLAGS``` in the file ```CMakeCache.txt``` in the build directory.
+**A:** You can work around this error by defining the macro ```BOOST_NO_CXX11_CONSTEXPR ```, e.g. by appending the string ```-DBOOST_NO_CXX11_CONSTEXPR``` to the cmake variable ```CMAKE_CXX_FLAGS``` in the file ```CMakeCache.txt``` in the build directory.
 
 ### Compilation errors from NVIDIA nvcc
 
