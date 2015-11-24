@@ -20,11 +20,10 @@ typedef vector<4, float>       color_type;
 // Scheduler instance, probably a class member
 // in a real-world example.
 sched_type sched;
-sched_params<decl_type(render_target)> sparams
-{
+auto sparams = make_sched_params(
     camera,
     render_target
-};
+    );
 
 // In this example, the kernel is passed to the
 // scheduler as a lambda. It specifies the code
