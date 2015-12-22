@@ -9,15 +9,26 @@ Routines like the customization point [intersect()](intersect()) or functions th
 
 Derived built-in operations, such as the intersection of a ray and a bounding-volume hierarchy or the result from [custom intersectors](basic_intersector), return instances of the `hit_record` `struct` pertaining to the contained primitive. This is also true if the bounding-volume hierarchy contains custom primitives.
 
-Visionaray provides a built-in `hit_record` `struct`s that is used for `ray / triangle` and `ray / sphere` intersections, as well as a `hit_record` struct for `ray / axis-aligned bounding box` intersections.
+Visionaray provides a built-in `hit_record` `struct`s for `ray / triangle` and `ray / sphere` intersections as well as for `ray / axis-aligned bounding box` intersections.
 
 Data Fields
 -----------
 
 ```
 hit_record - Ray, Triangle/Sphere
-    hit:        mask_type       // was an object hit (true/false)?
-    prim_id:    int_type        // id of the primitive (32-bit signed)
-    geom_id:    int_type        // id of the parent geometry (32-bit signed)
-    t:          scalar_type     // distance between ray origin and isect pos, FLT_MAX if no hit
+    hit:        mask_type       // Was an object hit (true/false)?
+    prim_id:    int_type        // Id of the primitive (32-bit signed)
+    geom_id:    int_type        // Id of the parent geometry (32-bit signed)
+    t:          scalar_type     // Distance between ray origin and intersection position, FLT_MAX if no hit
+    u:          scalar_type     // Surface parameter
+    v:          scalar_type     // Surface parameter
 ```
+
+```
+hit_record - Ray, AABB
+    hit:        mask_type       // Was an object hit (true/false)?
+    tnear:      scalar_type     // Distance between ray origin and nearest intersection, FLT_MAX if no hit
+    tfar:       scalar_type     // Distance between ray origin and farthest intersection, FLT_MAX if no hit
+```
+
+`mask_type` is boolean if `Ray` is a single ray, or a [SIMD mask](Packet-intrinsics) if `Ray` is a [ray packet](Ray-packet-concept).
