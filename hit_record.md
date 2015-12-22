@@ -9,7 +9,7 @@ Routines like the customization point [intersect()](intersect()) or functions th
 
 Derived built-in operations, such as the intersection of a ray and a bounding-volume hierarchy or the result from [custom intersectors](basic_intersector), return instances of the `hit_record` `struct` pertaining to the contained primitive. This is also true if the bounding-volume hierarchy contains custom primitives.
 
-Visionaray provides a built-in `hit_record` `struct`s for `ray / triangle` and `ray / sphere` intersections as well as for `ray / axis-aligned bounding box` intersections.
+Visionaray provides built-in `hit_record` `struct`s for `ray / triangle` and `ray / sphere` intersections as well as for `ray / axis-aligned bounding box` intersections.
 
 Data Fields
 -----------
