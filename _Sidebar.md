@@ -4,14 +4,14 @@
 * [More Examples](More-examples)
 * [Troubleshooting](Troubleshooting)
 * [Developer Guide](Developer-guide)
-  * [Scheduler and Kernel Concept](Scheduler-and-kernel-concept)
-  * [Built-in Schedulers and Kernels](Built-in-schedulers-and-kernels)
-  * [Ray Packet Concept](Ray-packet-concept)
-    * [Packet Intrinsics](Packet-intrinsics)
-  * [Built-in Utilities](Built-in-utilities)
-    * [Geometric Primitives](Geometric-primitives)
-    * [Acceleration Data Structures and Traversal](Acceleration-data-structures-and-traversal)
-    * [Texture Objects and Texture Intrinsics](Texture-objects-and-texture-intrinsics)
+  * Scheduler and Kernel Concept
+  * Built-in Schedulers and Kernels
+  * Ray Packet Concept
+    * Packet Intrinsics
+  * Built-in Utilities
+    * Geometric Primitives
+    * Acceleration Data Structures and Traversal
+    * Texture Objects and Texture Intrinsics
   * [Customization Points](Customization-points)
     * [intersect()](intersect())
     * hit_record
