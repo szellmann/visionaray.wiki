@@ -14,7 +14,7 @@
     * Texture Objects and Texture Intrinsics
   * [Customization Points](Customization-points)
     * [intersect()](intersect())
-    * hit_record
+    * [hit_record](hit_record)
     * [update_if() and is_closer()](update_if()-and-is_closer())
     * basic_intersector
     * get_normal()
