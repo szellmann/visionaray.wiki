@@ -10,7 +10,7 @@ The following list gives an overview of classes and functions that are customiza
 
 Customization points for user-defined primitives:
 * [intersect()](intersect())
-* hit_record
+* [hit_record](hit_record)
 
 Customization points to intercept existing traversal and intersection routines:
 * [update_if() and is_closer()](update_if()-and-is_closer())
