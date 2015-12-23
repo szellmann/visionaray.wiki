@@ -31,4 +31,6 @@ hit_record - Ray, AABB
     tfar:       scalar_type     // Distance between ray origin and farthest intersection, FLT_MAX if no hit
 ```
 
-`mask_type` is boolean if `Ray` is a single ray, or a [SIMD mask](Packet-intrinsics) if `Ray` is a [ray packet](Ray-packet-concept).
+* `scalar_type` holds a single decimal number if `Ray` is a single ray, or is a [SIMD floating-point type](Ray-packet-concept) if `Ray` is a [ray packet](Ray-packet-concept).
+* `mask_type` is boolean if `Ray` is a single ray, or a [SIMD mask](Ray-packet-concept) if `Ray` is a [ray packet](Ray-packet-concept).
+* `int_type` is a 32-bit signed integer if `Ray` is a single ray, or a [SIMD integer type](Ray-packet-concept) if `Ray` is a [ray packet](Ray-packet-concept).
