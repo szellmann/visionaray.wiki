@@ -5,7 +5,7 @@
 Description
 -----------
 
-Routines like the customization point [intersect()](intersect()) or functions that are derived from it return an instance of `struct` `hit_record` storing information that is associated with the ray / object intersection. The data returned from a ray / object intersection typically varies among primitive types. Visionaray provides a few `hit_record` implementations that may serve as a common base; the user is expected to return a custom `hit_record` from his or her custon ray / object intersection test if the built-in `hit_record`s provide insufficient data fields.
+Routines like the customization point [intersect()](intersect()) or functions that are derived from it return an instance of `struct` `hit_record` storing information that is associated with the ray / object intersection. The information returned from a ray / object intersection typically varies among primitive types. Visionaray provides a few `hit_record` implementations that may serve as a common base; the user is expected to return a custom `hit_record` from his or her custon ray / object intersection test if the built-in `hit_record`s provide insufficient data fields.
 
 Derived built-in operations, such as the intersection of a ray and a bounding-volume hierarchy or the result from [custom intersectors](basic_intersector), return instances of the `hit_record` `struct` pertaining to the contained primitive. This is also true if the bounding-volume hierarchy contains custom primitives.
 
