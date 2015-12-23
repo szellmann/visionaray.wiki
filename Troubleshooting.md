@@ -49,3 +49,9 @@ boost/fusion/adapted/struct/define_struct.hpp:34:9: note: expanded from macro 'B
 error: identifier "nullptr" is undefined
 ```
 **A:** CMake probably detected a local NVIDIA CUDA installation. NVIDIA CUDA builds are enabled by default. Either disable NVIDIA CUDA builds by adjusting the cmake variable ```VSNRAY_ENABLE_CUDA``` in the file ```CMakeCache.txt``` in the build directory, or pass compiler flags to nvcc to compile in C++-11 mode. For more information on this, see the [Building with NVIDIA CUDA support section](Getting-started#build-cuda) in the [Getting Started Guide](Getting-started).
+
+### General problems with source code builds
+
+**Q:** Visionaray compiled successfully but when using the viewer or the example programs frame rates are inacceptable even for moderately sized models.
+
+**A:** Although there are many possible sources of performance issues, and performance may in general vary on different platforms, one particular source of severe performance issues is using binaries that were compiled in Debug mode. With the CPU code path, which relies heavily on compiler optimizations such as function inlining or use of SIMD datapaths, it is crucial that binaries are compiled with a sufficiently high optimization level. You can accomplish this by choosing the `Release` build option (edit the cmake variable ```CMAKE_BUILD_TYPE``` in the file ```CMakeCache.txt``` in the build directory). It is also recommended to pass an architecture flag that describes the SIMD instruction set architecture of the target CPU (edit the cmake variables ```CMAKE_CXX_FLAGS``` | ```CMAKE_CXX_FLAGS_{build-type}``` in the file ```CMakeCache.txt``` in the build directory). See the documentation of your compiler for such a flag; for GCC-compatible compilers, examples are ```-msse4.1``` or ```-mavx2```.
