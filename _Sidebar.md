@@ -7,6 +7,7 @@
   * Scheduler and Kernel Concept
   * Built-in Schedulers and Kernels
   * Ray Packet Concept
+    * Built-in SIMD Types
     * Packet Intrinsics
   * Built-in Utilities
     * Geometric Primitives
