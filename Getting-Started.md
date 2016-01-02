@@ -99,8 +99,11 @@ vsnray-viewer <filename.obj>
 
 where filename.obj is a wavefront obj 3-D file containing geometry that is made up of polygons. For a complete list of command line arguments, please refer to the help dialog of the viewer application.
 
-The viewer supports several keyboard shortcuts, which unfortunately are not that well documented or prominently advertised in the application yet:
+The viewer supports the following mouse interaction modes and keyboard shortcuts:
 
+* **LMB**: Rotate the scene.
+* **MMB**: Pan the scene (Mac OS X: **LMB** + **Key-ALT**).
+* **RMB**: Zoom into the scene.
 * **Key-1**: Switch to **ray casting** algorithm (default).
 * **Key-2**: Switch to **ray tracing** algorithm.
 * **Key-3**: Switch to **path tracing** algorithm.
