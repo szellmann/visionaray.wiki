@@ -198,10 +198,10 @@ traverse_leaves(
     [&](node_type n)
     {
         // Assume index_bvh.
-        auto first_prim = n.index_range().first;
-        auto last_prim  = n.index_range().last;
+        auto first_index = n.index_range().first;
+        auto last_index  = n.index_range().last;
 
-        for (auto i = first_prim; i != last_prim; ++i)
+        for (auto i = first_index; i != last_index; ++i)
         {
             auto prim = my_bvh.primitive(my_bvh.indices()[i]);
             do_something_with(prim);
