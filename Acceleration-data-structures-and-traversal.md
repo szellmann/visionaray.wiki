@@ -51,7 +51,7 @@ index_vector     [cuda_]index_bvh<P>::indices()
 primitive_type   [cuda_]index_bvh<P>::primitve(indirect_index)
 ```
 
-> **NOTE:** Accessing the internal data structures is in general only necessary if the user wants to implement custom BVH access functions. If the user only desires to intersect rays with the BVH, knowledge of the internal data layout of the acceleration data structure is not necessary.
+> **NOTE:** Accessing the internal data structures is in general only necessary if the user wants to implement custom BVH functionality. If the user only desires to intersect rays with the BVH, knowledge of the internal data layout of the acceleration data structure is not necessary.
 
 Acceleration Data Structure References
 --------------------------------------
