@@ -75,7 +75,10 @@ device_bvh_type device_bvh;
 
 // Initially, e.g. in main():
 // Generate BVH on the CPU...
-host_bvh = build<host_bvh_type>(my_primitive_vector.data(), my_primitive_vector.size());
+host_bvh = build<host_bvh_type>(
+    my_primitive_vector.data(),
+    my_primitive_vector.size()
+    );
 
 // ...and copy to the GPU
 device_bvh = device_bvh_type(host_bvh);
