@@ -22,7 +22,7 @@ void update_if(HitRecord& destination, HitRecord source, Conditional cond);
 * `HitRecord` is a user-defined `struct` or `class` containing hit information.
 * `Conditional` is a routine taking two HitRecord instances, and returning a mask type (see [packet intrinsics](packet-intrinsics)).
 * `destination` is a modifiable reference.
-* ```visionaray::hit_record<basic_ray<T>, primitive<unsigned>>``` provides a basic implementation for type `HitRecord` (see [hit_record](hit-record)).
+* ```visionaray::hit_record<basic_ray<T>, primitive<unsigned>>``` provides a basic implementation for type `HitRecord` (see [hit_record](hit_record)).
 * A mask type may e.g. be one of `bool`, `visionaray::simd::mask4`, or `visionaray::simd::mask8`.
 
 ```
