@@ -56,7 +56,7 @@ primitive_type   [cuda_]index_bvh<P>::primitve(indirect_index)
 Acceleration Data Structure References
 --------------------------------------
 
-Sometimes it is necessary to access acceleration data structures from different contexts: e.g. construct a BVH on the CPU, and access the BVH from a kernel that runs on the GPU. For such a configuration and for static scenes, the acceleration data structure is typically constructed once per application run, while the compute kernel that triggers GPU rendering is called once per frame. Then, the BVH is constructed on the CPU and initially copied to the GPU once. In order to refer to the correct BVH on the GPU without having to copy it once per frame, a light weight reference is copied to the device, that stores only pointers rather than deep copies of lists containing primitives, nodes, or indices, and that is obtained via the BVHs ```ref()``` function. The following pseudo code snippet demonstrates this idiom.
+Sometimes it is necessary to access acceleration data structures from different contexts: e.g. construct a BVH on the CPU, and access the BVH from a kernel that runs on the GPU. For such a configuration and for static scenes, the acceleration data structure is typically constructed once per application run, while the compute kernel that triggers GPU rendering is called once per frame. Then, the BVH is constructed on the CPU and initially copied to the GPU once. In order to refer to the correct BVH on the GPU without having to copy it over and over again for each frame, a light weight reference is copied to the device, that stores only pointers rather than deep copies of lists containing primitives, nodes, or indices, and that is obtained via the BVHs ```ref()``` function. The following pseudo code snippet demonstrates this idiom.
 
 ```C++
 
@@ -93,7 +93,7 @@ auto bvh_reference = device_bvh.ref();
 
 // Render a frame.
 device_scheduler.frame(
-    [&] VSNRAY_GPU_FUNC (R ray) // Context switch from CPU to GPU.
+    [=] VSNRAY_GPU_FUNC (R ray) // Context switch from CPU to GPU.
     {
         // Use the bvh reference.
         intersect(ray, bvh_reference);
