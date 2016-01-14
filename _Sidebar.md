@@ -11,7 +11,7 @@
     * Packet Intrinsics
   * Built-in Utilities
     * Geometric Primitives
-    * Acceleration Data Structures and Traversal
+    * [Acceleration Data Structures and Traversal](Acceleration-data-structures-and-traversal)
     * Texture Objects and Texture Intrinsics
   * [Customization Points](Customization-points)
     * [intersect()](intersect())
