@@ -109,7 +109,7 @@ device_scheduler.frame(
 ```
 
 <a name="ref_list"></a>
-Another common use case for acceleration data structure references is traversing a list of acceleration data structures, where the list contains references to members rather than full data copies. This can e.g. be useful if the number of primitives exceeds the maximum primitive count and must be split and distributed to multiple acceleration data structures:
+Another common use case for acceleration data structure references is traversing a list of acceleration data structures, where the list contains references rather than full data copies. This can e.g. be useful if the number of primitives exceeds the maximum primitive count and must be split and distributed to multiple acceleration data structures:
 
 ```C++
 
