@@ -10,7 +10,7 @@ Schedulers describe the interface to the hardware, while kernels describe the ra
 
 Schedulers implement a generic interface that exposes a member function ```frame()``` taking parameters as well as a kernel instance. Kernels may be C-style functions with a fixed interface, but typically are implemented as functors or C++11 lambda functions so they have access to (non-global) data that is used during ray traversal.
 
-The minimal kernel interface takes a single ray as a parameter and returns an RGBA color. The following code snippets shows three version of this same kernel.
+The minimal kernel interface takes a single ray as a parameter and returns an RGBA color. The following code snippet shows three version of this same kernel.
 
 ```C++
 
@@ -47,3 +47,49 @@ auto kernel3 = [](ray r) -> visionaray::vec4
     return vec4(0.0f);
 };
 ```
+
+The scheduler, before calling ```frame()```, must be initialized with a few simple parameters so that it can generate primary rays (i.e. rays that originate at a virtual camera position and are headed towards the location of the image plane in world space) and store the traversal result (e.g. colors, normals, or depth information) in a virtual or hardware buffer.
+
+```C++
+//---------------------------------------------------------
+
+// We can choose from several built-in schedulers, e.g.:
+
+cuda_sched<ray>  gpu_sched; // NVIDIA-CUDA scheduler
+tiled_sched<ray> cpu_sched; // x86-compatible multi-threaded
+                            // scheduler
+
+//---------------------------------------------------------
+
+// Parameters to generate primary rays and
+// store ray traversal result
+
+auto gpu_params = make_sched_params(
+        cam,              // the virtual camera
+        gpu_render_target // storage for the ray
+                          // tracing result
+        );
+
+auto cpu_params = make_sched_params(
+        cam,              // the virtual camera
+        cpu_render_target // storage for the ray
+                          // tracing result
+        );
+
+
+//---------------------------------------------------------
+
+// Call kernels in frame().
+// Those are the kernels from above.
+
+cpu_sched.frame(kernel1, cpu_params);
+gpu_sched.frame(kernel2, gpu_params);
+
+
+//---------------------------------------------------------
+
+// The render targets can now e.g. be displayed,
+// or processed further
+```
+
+Note that different hardware typically also requires dedicated _render targets_. Render targets encapsulate storage e.g. for colors or depth values, and are optimized for the specific target hardware. They also provide access to their underlying data using pixel access. When rendering with NVIDIA CUDA, it may e.g. be desirable that the color obtained from ray tracing is not copied to CPU memory, and then immediately back to GPU memory to display it with OpenGL, but rather remains on the GPU for display. This can efficiently be achieved with a dedicated render target that implements CUDA / OpenGL interoperability, the built-in ```pixel_unpack_buffer_rt``` render target.
