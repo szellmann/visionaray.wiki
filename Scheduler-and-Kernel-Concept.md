@@ -5,3 +5,5 @@
 _Kernels_ and _schedulers_ are the basic building blocks of a Visionaray application. The nomenclature is borrowed from parallel computing. In parallel compute, schedulers generate threads e.g on one of several multi-processor cores, and kernels are code snippets that are executed by a single thread. Taking this metaphor to the realm of ray tracing algorithms, schedulers generate batches of _rays_ e.g. on a compute core or on a cluster, while kernels determine the way that _ray traversal_ is performed.
 
 Schedulers describe the interface to the hardware, while kernels describe the ray tracing user code that is executed on the hardware. While schedulers are meant to be reused for different algorithms, kernels optimally are written once and executed on every hardware.
+
+<img src="https://github.com/szellmann/visionaray/wiki/img/scheduler_kernel.png" alt="Scheduler and kernel concept" width="400" />
