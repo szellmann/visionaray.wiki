@@ -48,7 +48,7 @@ auto kernel3 = [](ray r) -> visionaray::vec4
 };
 ```
 
-The scheduler, before calling ```frame()```, must be initialized with a few simple parameters so that it can generate primary rays (i.e. rays that originate at a virtual camera position and are headed towards the location of the image plane in world space) and store the traversal result (e.g. colors, normals, or depth information) in a virtual or hardware buffer.
+Before the programmer may call ```frame()```, the scheduler must be initialized with a few simple parameters so that it can generate primary rays (i.e. rays that originate at a virtual camera position and are headed towards the location of the image plane in world space) and store the traversal result (e.g. colors, normals, or depth information) in a virtual or hardware buffer.
 
 ```C++
 //---------------------------------------------------------
@@ -93,3 +93,5 @@ gpu_sched.frame(kernel2, gpu_params);
 ```
 
 Note that different hardware typically also requires dedicated _render targets_. Render targets encapsulate storage e.g. for colors or depth values, and are optimized for the specific target hardware. They also provide access to their underlying data using pixel access. When rendering with NVIDIA CUDA, it may e.g. be desirable that the color obtained from ray tracing is not copied to CPU memory, and then immediately back to GPU memory to display it with OpenGL, but rather remains on the GPU for display. This can efficiently be achieved with a dedicated render target that implements CUDA / OpenGL interoperability, the built-in ```pixel_unpack_buffer_rt``` render target.
+
+This overall concept allows for ray tracing algorithms to be written _once_ rather than _once per target hardware_. While the wide majority of users is generally expected to write kernels, and only a few users will potentially implement new schedulers for some dedicated hardware, by writing new schedulers, the new hardware is  immediately available for executing existing kernels.
