@@ -6,4 +6,4 @@ _Kernels_ and _schedulers_ are the basic building blocks of a Visionaray applica
 
 Schedulers describe the interface to the hardware, while kernels describe the ray tracing user code that is executed on the hardware. While schedulers are meant to be reused for different algorithms, kernels optimally are written once and executed on every hardware.
 
-<img src="https://github.com/szellmann/visionaray/wiki/img/scheduler_kernel.png" alt="Scheduler and kernel concept" width="400" />
+<img src="https://github.com/szellmann/visionaray/wiki/img/scheduler_kernel.png" alt="Scheduler and kernel concept" width="600" />
