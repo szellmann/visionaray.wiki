@@ -10,7 +10,7 @@ Schedulers describe the interface to the hardware, while kernels describe the ra
 
 Schedulers implement a generic interface that exposes a member function ```frame()``` taking parameters as well as a kernel instance. Kernels may be C-style functions with a fixed interface, but typically are implemented as functors or C++11 lambda functions so they have access to (non-global) data that is used during ray traversal.
 
-The minimal kernel interface takes a single ray as a parameter and returns an RGBA color. The following code snippet shows three version of this same kernel.
+The minimal kernel interface takes a single ray as a parameter and returns an RGBA color. The following code snippet shows three versions of this same kernel.
 
 ```C++
 
