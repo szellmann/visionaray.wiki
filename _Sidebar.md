@@ -4,7 +4,7 @@
 * [More Examples](More-examples)
 * [Troubleshooting](Troubleshooting)
 * [Developer Guide](Developer-guide)
-  * Scheduler and Kernel Concept
+  * [Scheduler and Kernel Concept](Scheduler-and-Kernel-Concept)
   * Built-in Schedulers and Kernels
   * Ray Packet Concept
     * Built-in SIMD Types
