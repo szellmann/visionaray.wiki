@@ -36,13 +36,15 @@ vec4 kernel1(ray r)
 
 // Kernel as C++03 functor.
 
-struct kernel2
+struct kernel2_t
 {
     vec4 operator()(ray r)
     {
         return vec4(0.0f);
     }
 };
+
+kernel2_t kernel2;
 
 //---------------------------------------------------------
 
