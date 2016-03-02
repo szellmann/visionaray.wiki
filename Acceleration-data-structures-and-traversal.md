@@ -5,7 +5,7 @@
 Rationale
 ---------
 
-Ray tracing and similar algorithms have complexity _O(nm)_, where _n_ relates to the screen resolution rendered for, and _m_ relates to the number of geometric primitives that constitutes the virtual scene. Ray tracing algorithms are recursive by nature, and ray vs. geometric object intersection is the dominant operation with ray tracing. Because of that, it is customary to arrange the geometric primitives based on spatial proximity, and to test for a compound object that is cheap to intersect with a ray (e.g. an axis-aligned bounding box), before testing for all primitives the compound object contains. By building a hierarchy over compound objects, the complexity of the ray tracing algorithm can be reduced to _O(nlog(m))_, because rather than testing against the whole list of geometric primitives, the intersection of a ray with all primitives is reduced to a few down-traversals through the hierarchy, and some leaf node traversals, with nodes typically storing only a handful of geometric primitives, even if the scene consists of millions of primitives.
+Ray tracing and similar algorithms have complexity _O(nm)_, where _n_ relates to the screen resolution rendered for, and _m_ relates to the number of geometric primitives that constitute the virtual scene. Ray tracing algorithms are recursive by nature, and ray vs. geometric object intersection is the dominant operation with ray tracing. Because of that, it is customary to arrange the geometric primitives based on spatial proximity, and to test for a compound object that is cheap to intersect with a ray (e.g. an axis-aligned bounding box), before testing for all primitives the compound object contains. By building a hierarchy over compound objects, the complexity of the ray tracing algorithm can be reduced to _O(nlog(m))_, because rather than testing against the whole list of geometric primitives, the intersection of a ray with all primitives is reduced to a few down-traversals through the hierarchy, and some leaf node traversals, with nodes typically storing only a handful of geometric primitives, even if the scene consists of millions of primitives.
 
 Acceleration Data Structures Implemented in Visionaray
 ------------------------------------------------------
@@ -13,7 +13,7 @@ Acceleration Data Structures Implemented in Visionaray
 The ray tracing literature traditionally refers to these hierarchies, which are most often implemented as binary trees, as _acceleration data structures_. The choice of acceleration data structure is influenced by several decision criteria:
 
 * Data variance: is the scene static or dynamic?
-* Construction time for the acceleration data.
+* Construction time for the acceleration data structure.
 * Time to image once the acceleration data structure is constructed.
 * Memory requirements of the acceleration data structure.
 * Target hardware, support for dynamic branching, caches etc.
