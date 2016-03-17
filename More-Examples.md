@@ -35,6 +35,19 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
   </tr>
   <tr>
     <td width=280>
+<img src="https://github.com/szellmann/visionaray/wiki/img/multi-volume-example.png" alt="Multi-volume rendering example" width="256" height="256" />
+    </td>
+    <td valign="top">
+      <b>Multi-Volume Rendering Example</b>
+      <ul>
+        <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/multi_volume">Source Code</a></li>
+        <li>Shows a more complex kernel that is also callable from CUDA.</li>
+        <li>Demonstrates using the built-in 1-D and 3-D texture types with CUDA.</li>
+       </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width=280>
 <img src="https://github.com/szellmann/visionaray/wiki/img/intersector-example.png" alt="Custom intersector example" width="256" height="256" />
     </td>
     <td valign="top">
