@@ -41,6 +41,7 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
       <b>Multi-Volume Rendering Example</b>
       <ul>
         <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/multi_volume">Source Code</a></li>
+        <li><a href="https://youtu.be/aMRb3LJzgXs">Screen Cast on YouTube</a></li>
         <li>Shows a more complex kernel that is also callable from CUDA.</li>
         <li>Demonstrates using the built-in 1-D and 3-D texture types with CUDA.</li>
        </ul>
