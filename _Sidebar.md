@@ -13,7 +13,7 @@
     * Geometric Primitives
     * [Acceleration Data Structures and Traversal](Acceleration-data-structures-and-traversal)
     * Surface Properties and Materials
-    * Texture Objects and Texture Intrinsics
+    * [Texture Objects and Texture Intrinsics](Texture-objects-and-texture-intrinsics)
   * [Customization Points](Customization-points)
     * [intersect()](intersect())
     * [hit_record](hit_record)
