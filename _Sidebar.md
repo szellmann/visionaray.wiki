@@ -5,11 +5,12 @@
 * [Troubleshooting](Troubleshooting)
 * [Developer Guide](Developer-guide)
   * [Scheduler and Kernel Concept](Scheduler-and-Kernel-Concept)
-  * Built-in Schedulers and Kernels
+  * [Built-in Schedulers and Kernels](Built in schedulers and kernels)
   * Ray Packet Concept
     * Built-in SIMD Types
     * Packet Intrinsics
   * Built-in Utilities
+    * Pixel sampling with primary rays
     * Geometric Primitives
     * [Acceleration Data Structures and Traversal](Acceleration-data-structures-and-traversal)
     * Surface Properties and Materials
