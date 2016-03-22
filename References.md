@@ -4,4 +4,5 @@
 
 * <a name="Sti09">[Sti09]</a> _Spatial Splits in Bounding Volume Hierarchies_. Martin Stich, Heiko Friedrich, Andreas Dietrich, HPG '09 Proceedings of the Conference on High Performance Graphics 2009, pp. 7-13.
 * <a name="Wal07">[Wal07]</a> _On fast Construction of SAH-based Bounding Volume Hierarchies_. Ingo Wald, RT '07 Proceedings of the 2007 IEEE Symposium on Interactive Ray Tracing, pp. 33-40.
+* <a name="Whi80">[Whi80]</a> _An Improved Illumination Model for Shaded Display_. Turner Whitted, Communications of the ACM, Volume 23 Issue 6, June 1980, pp. 343-349.
 * <a name="Zel15">[Zel15]</a> _Advanced Texture Filtering: A Versatile Framework for Reconstructing Multi-Dimensional Image Data on Heterogeneous Architectures_. Stefan Zellmann, Yvonne Percan, Ulrich Lang, VDA 2015 Proceedings of Visualization and Data Analysis 2015.
