@@ -79,7 +79,7 @@ Params make_sched_params(
 
 ```Params``` is a generic struct containing the parameters. Its type is not easily deducible by the developer.
 
-> **NOTE:** Deducing the viewing configuration from a ```visionaray::camera```, which implements a (perspective) pinhole camera model, can result in slightly better rendering performance because primary rays can be interpolated. Providing matrix transforms for perspective projection ("projection matrix") and for the viewing transform ("view matrix") incurs a slight overhead because two matrix multiplications must be performed to generate primary rays. Being able to obtain the viewing configuration from two matrices is however more flexible because the projection type is not limited to the perspective model.
+> **NOTE:** Deducing the viewing configuration from a ```visionaray::camera```, which implements a (perspective) pinhole camera model, can result in slightly better rendering performance because primary rays can be interpolated. Providing matrix transforms for perspective projection ("projection matrix") and for the viewing transform ("view matrix") incurs a slight overhead because two matrix multiplications must be performed for each primary ray. Being able to obtain the viewing configuration from two matrices is however more flexible because the projection type is not limited to the perspective model.
 
 ### Optional scheduler parameter
 > We are still working on this, so please check back soon.
