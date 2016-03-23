@@ -39,6 +39,8 @@ void Scheduler::frame(Kernel k, Params p, unsigned frame_num = 0);
 
 ```k``` is a C-style function, C++ functor, or C++ lambda function that is callable with a ray as first parameter. ```p``` is an instance of a parameter struct with data members as described [below](#sched_params). ```frame_num``` is a counter that can be used for rendering with progressive refinement as described in the section on [Pixel Samplers](). If a pixel sampler that supports progressive refinement was chosen, the user is responsible of incrementing the ```frame_num``` counter each time a new refinement frame is rendered, and of resetting the counter to ```0``` when a viewing configuration was chosen.
 
+> **INFO:** A viewing configuration contains all information that is necessary to generate primary rays from. Most generally, a viewing configuration must contain enough information to deduce how many primary rays are generated, to determine the origin position and direction vector for each primary ray, and to deduce at which memory position in the render target the ray tracing result should be stored. The schedulers coming with Visionaray all imply a correspondence between image pixels and primary rays, which is however in general not necessary with custom schedulers. When it comes to the built-in schedulers, a viewing configuration update is typically initiated by moving the virtual camera, by resizing the rendering canvas, or by changing intrinsic camera parameters such as the focal length.
+
 <a name="sched_params"></a>
 ### Setting up parameters for built-in schedulers
 
