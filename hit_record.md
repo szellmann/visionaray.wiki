@@ -13,6 +13,8 @@ Visionaray provides built-in `hit_record` `struct`s for `ray / triangle` and `ra
 
 The user can reuse the `hit_record` `struct` for `ray / triangle` and `ray / sphere` intersections by deriving from the base `class template` `visionaray::primitive` and by returning an instance of type `hit_record<R, primitive>` from her custom `intersect()` routine. In that case, the data fields `prim_id` - a unique 32-bit signed integer primitive identifier, and `geom_id` - a 32-bit signed integer geometry identifier that can e.g. be used by kernels as an index to material or texture lists, must be manually set.
 
+In order to fulfill the `hit_record` concept, a custom data type must provide the member `typedef` `scalar_type`.
+
 Data Fields
 -----------
 
