@@ -164,7 +164,9 @@ Acceleration Data Structure Traversal
 
 ### Traversal to find the intersection with rays
 
-Acceleration data structures are internally treated as compound geometric objects and are compatible with the ```intersect()``` function (see [intersect customization point](intersect())) as well as with custom intersectors (see basic_intersector). When intersect() is called for an acceleration data structure, the same ```hit_record``` type is returned that the ```intersect()``` function for type ```P``` stored by the acceleration data structure would return. ```intersect()``` for acceleration data structures internally uses the ```update_if()``` and ```is_closer()``` functions to determine if the result should be updated or not when traversing the primitives of a leaf node. ```update_if()``` and ```is_closer()``` are customization points that can be overwritten by the user (see [update_if() and is_closer()](update_if()-and-is_closer())).
+Acceleration data structures are internally treated as compound geometric objects and are compatible with the ```intersect()``` function (see [intersect customization point](intersect())) as well as with custom intersectors (see basic_intersector). When intersect() is called for an acceleration data structure, the ```hit_record``` type that is returned by the ```intersect()``` function contains all data fields that the ```hit_record``` for the primitive type ```P``` managed by the acceleration data structure would return (the ```hit_record``` associated with the accelerator contains some extra information for internal data handling and extends ```P```'s ```hit_record``` using C++ inheritance).
+
+```intersect()``` for acceleration data structures internally uses the ```update_if()``` and ```is_closer()``` functions to determine if the result should be updated or not when traversing the primitives of a leaf node. ```update_if()``` and ```is_closer()``` are customization points that can be overwritten by the user (see [update_if() and is_closer()](update_if()-and-is_closer())).
 
 ### General traversal
 
