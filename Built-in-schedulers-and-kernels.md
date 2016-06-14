@@ -46,7 +46,7 @@ void Scheduler::frame(Kernel k, Params p, unsigned frame_num = 0);
 
 Schedulers are parameterized with data to obtain the viewing configuration from, and with a ```render_target``` that provides storage and custom functionality for the ray tracing result. The built-in schedulers can derive the viewing configuration from two types of input:
 
-- Camera matrices (projection and viewing transform) and a viewport rectangle.
+- Camera matrices (projection and viewing transform).
 - A virtual camera set up using the built-in type ```visionaray::camera```.
 
 In addition to that, a mutable reference to a render target must be provided as a scheduler parameter.
@@ -57,12 +57,11 @@ The utility function ```make_sched_params()``` can be used to generate a schedul
 
 //---------------------------------------------------------
 
-// Get primary rays from matrices and viewport rectangle:
+// Get primary rays from camera matrices:
 
 Params make_sched_params(
         visionaray::mat4   view_matrix,
         visionaray::mat4   proj_matrix,
-        visionaray::recti  viewport,
         RenderTarget&      rendertarget
         );
 
