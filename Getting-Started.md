@@ -114,7 +114,3 @@ The viewer supports the following mouse interaction modes and keyboard shortcuts
 * **Key-F5**: Toggle **full screen** mode.
 * **Key-ESC**: Exit **full screen** mode.
 * **Key-q**: Quit viewer application.
-
-### ... as an OpenCOVER plugin
-
-> We are still working on this, so please check back soon.
