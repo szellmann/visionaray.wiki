@@ -27,6 +27,7 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
       <b>Multi-Hit Example</b>
       <ul>
         <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/multi_hit">Source Code</a></li>
+        <li><a href="https://youtu.be/wv8ZkVoHtDw">Screen Cast on YouTube</a></li>
         <li>Custom kernel using multi-hit traversal to obtain the (up to) N=16 first ray / object intersections.</li>
         <li>Shows how to write a simple Visionaray kernel with CUDA.</li>
        </ul>
