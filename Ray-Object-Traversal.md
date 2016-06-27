@@ -19,7 +19,7 @@ An additional query type, which is however not implemented by the Visionaray API
 Implementation
 --------------
 
-Ray / object traversal in Visionaray is implemented in terms of three template functions: `closest_hit()`, `any_hit()`, and `multi_hit()`. The following code listings show exemplarily how the three template functions may be used. The traversal functions are passed random-access iterators to the first element and one element past the last element in a list of geometric primitives, which may e.g. be setup as follows.
+Ray / object traversal in Visionaray is implemented in terms of three template functions: `closest_hit()`, `any_hit()`, and `multi_hit()`. The following code listings show exemplarily how the three template functions may be used. The traversal functions are passed random-access iterators to the first element and one element past the last element in a list of geometric primitives, which may e.g. be set up as follows.
 
 ```C++
 
