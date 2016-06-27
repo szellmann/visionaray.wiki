@@ -7,8 +7,6 @@
   * [Scheduler and Kernel Concept](Scheduler-and-Kernel-Concept)
   * [Built-in Schedulers and Kernels](Built in schedulers and kernels)
   * Ray Packet Concept
-    * Built-in SIMD Types
-    * Packet Intrinsics
   * [Ray / Object Traversal](Ray-Object-Traversal)
   * Pixel sampling with primary rays
   * Geometric Primitives
