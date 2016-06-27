@@ -9,10 +9,10 @@
   * Ray Packet Concept
     * Built-in SIMD Types
     * Packet Intrinsics
+  * [Ray / Object Traversal](Ray-Object-Traversal)
   * Built-in Utilities
     * Pixel sampling with primary rays
     * Geometric Primitives
-    * [Ray / Object Traversal](Ray-Object-Traversal)
     * [Acceleration Data Structures and Traversal](Acceleration-data-structures-and-traversal)
     * Surface Properties and Materials
     * [Texture Objects and Texture Intrinsics](Texture-objects-and-texture-intrinsics)
