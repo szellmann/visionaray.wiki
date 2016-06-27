@@ -178,7 +178,8 @@ Ray / object traversal can also be customized by means of using [custom intersec
 ```C++
 //---------------------------------------------------------
 
-// Simple custom intersector.
+// Simple custom intersector intercepting
+// intersect(ray, triangle).
 
 struct custom_intersector
     : basic_intersector<custom_intersector>
