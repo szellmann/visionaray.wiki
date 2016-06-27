@@ -197,13 +197,14 @@ struct custom_intersector
 
 //---------------------------------------------------------
 
-// Call traversal template with intersector.
+
+// With a custom intersector, instead of
+// calling intersect() directly, closest_hit()
+// will first call intersector.operator(), which
+// may (or may not) route through to intersect().
 custom_intersector intersector;
 
-// Instead of calling intersect() directly,
-// closest_hit() will first call intersector.operator()
-// which may (or may not) route through to
-// intersect().
+// Call traversal template with intersector.
 auto hit_rec = closest_hit(
         ray,
         primitives.begin(),
