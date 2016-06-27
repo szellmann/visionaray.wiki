@@ -155,7 +155,7 @@ auto hit_recs = multi_hit<16>(
 
 ### Customize Ray / Object Traversal
 
-Ray / object traversal can be customized in several ways. The most natural way for the user to customize traversal is by providing her own geometric primitive type with a custom [intersect()](intersect()) overload and optionally a custom [hit_record](hit_record). The traversal functions internally use the following control flow (exemplarily outlined using the `closest_hit()` function) to determine intersections and update the traversal result.
+Ray / object traversal can be customized in several ways. The most natural way for the user to customize traversal is by providing her own geometric primitive type with a custom [intersect()](intersect()) overload and optionally a custom [hit_record](hit_record). The traversal functions internally use the following control flow (exemplarily outlined for the `closest_hit()` function) to determine intersections and update the traversal result.
 
 ```C++
 HitRecord closest_hit(Ray ray, Primitive first, Primitive last)
