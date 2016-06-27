@@ -184,17 +184,17 @@ struct custom_intersector
     template <typename Ray>
     auto operator(Ray r, triangle_t tri)
         -> decltype(intersect(r, tri)) // return just what
-                                       // intersect() would return
+                                       // intersect() would return.
     {
         // Some custom logic here that
-        // intercepts intersect()
+        // intercepts intersect().
     }
 };
 
 
 //---------------------------------------------------------
 
-// Call traversal template with intersector
+// Call traversal template with intersector.
 custom_intersector intersector;
 
 // Instead of calling intersect() directly,
