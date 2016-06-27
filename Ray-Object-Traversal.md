@@ -173,7 +173,7 @@ HitRecord closest_hit(Ray ray, Primitive first, Primitive last)
 
 By providing overloads for the [udate_if()](update_if()-and-is_closer()) and [is_closer()](update_if()-and-is_closer()) customization points, the user can influence the way that the traversal functions determine if one geometric primitive is closer to the ray's origin than another one, and if the hit record that is returned requires update.
 
-Ray / object traversal can also be customized by means of using [custom intersectors](basic_intersector). In that case, the user will write a functor implementing the interface of `intersect()` in its `operator()` to implement custom behavior. This can be used to ignore certain ray / primitive intersections based e.g. on a texture lookup. For a detailed description of custom intersectors, see the [documentation for that feature](basic_intersector). The custom intersector instance is passed to the  traversal function templates as fourth parameter.
+Ray / object traversal can also be customized by means of using [custom intersectors](basic_intersector). In that case, the user will write a functor implementing the interface of `intersect()` in its `operator()` to implement custom behavior. This can be used to ignore certain ray / primitive intersections based e.g. on a texture lookup. For a detailed description of custom intersectors, see the [documentation for that feature](basic_intersector). The custom intersector instance is passed to the  traversal function templates as a fourth function parameter.
 
 ```C++
 //---------------------------------------------------------
