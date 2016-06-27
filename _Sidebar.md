@@ -12,7 +12,7 @@
   * Built-in Utilities
     * Pixel sampling with primary rays
     * Geometric Primitives
-    * Ray / Object Traversal
+    * [Ray / Object Traversal](Ray-Object-Traversal)
     * [Acceleration Data Structures and Traversal](Acceleration-data-structures-and-traversal)
     * Surface Properties and Materials
     * [Texture Objects and Texture Intrinsics](Texture-objects-and-texture-intrinsics)
