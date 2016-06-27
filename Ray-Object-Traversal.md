@@ -12,6 +12,8 @@ In most real world applications, the user will however need to test rays for int
 * Any-Hit: determines any intersection of the ray with the set of geometric primitives. Any-Hit testing in general also has _O(n)_ complexity, where _n_ is the number of geometric primitives, but implies a termination criterion to stop traversal when the first primitive was hit.
 * Multi-Hit: determines the first _N_ closest hits with the set of geometric primitives. This operation in general has complexity _O(nN)_, with _n_ being the number of geometric primitives, because each time the algorithm finds a valid intersection, the [hit_record](hit_record) associated with the intersection is inserted into a sorted list of length _N_.
 
+<img src="https://github.com/szellmann/visionaray/wiki/img/traversal_types.png" alt="Traversal types" width="600" />
+
 An additional query type, which is however not implemented by the Visionaray API, is All-Hit, where all intersections of geometric primitives with the ray or the packet of rays are recorded. All-Hit can be implemented by using Multi-Hit traversal and a conservative estimate for _N_. For an overview of ray / object traversal concepts see e.g. [Ams15](References#Ams15).
 
 Implementation
