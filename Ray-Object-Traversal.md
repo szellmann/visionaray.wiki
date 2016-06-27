@@ -60,8 +60,8 @@ auto hit_rec = closest_hit(
 
 // intersect(ray, triangle) returns a
 // hit_record<primitive>, and so does
-// closest_hit(). Let's do smth. useful
-// with it.
+// closest_hit() in this case.
+// Let's do smth. useful with it.
 
 std::cout << hit_rec.hit << '\n';
 std::cout << hit_rec.t << '\n';
