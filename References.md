@@ -2,6 +2,7 @@
 
 > **Note that the current version of Visionaray is an early preview. At this stage, the framework, including the API, are likely to undergo frequent changes.**
 
+* <a name="Ams15">[Ams15]</a> _An Evaluation of Multi-Hit Ray Traversal in a BVH using Existing First-Hit/Any-Hit Kernels_. Jefferson Amstutz, Christiaan Gribble, Johannes Günther, Ingo Wald, Journal of Computer Graphics Techniques (JCGT), Volume 4, Issue 4, December 2015, pp. 72-90.
 * <a name="Kaj86">[Kaj86]</a> _The Rendering Equation_. James T. Kajiya, SIGGRAPH '86 Proceedings of the 13th Annual Conference on Computer Graphics and Interactive Techniques 1986, pp. 143-150.
 * <a name="Sti09">[Sti09]</a> _Spatial Splits in Bounding Volume Hierarchies_. Martin Stich, Heiko Friedrich, Andreas Dietrich, HPG '09 Proceedings of the Conference on High Performance Graphics 2009, pp. 7-13.
 * <a name="Wal07">[Wal07]</a> _On fast Construction of SAH-based Bounding Volume Hierarchies_. Ingo Wald, RT '07 Proceedings of the 2007 IEEE Symposium on Interactive Ray Tracing, pp. 33-40.
