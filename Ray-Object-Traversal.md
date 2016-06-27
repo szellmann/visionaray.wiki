@@ -215,7 +215,7 @@ auto hit_rec = closest_hit(
 
 ### Traversal with Acceleration Data Structures
 
-When accelerating ray / object traversal e.g. [by using bounding volume hierarchies](Acceleration-data-structures-and-traversal), the traversal query type (Closest-Hit, Any-Hit, Multi-Hit) is automatically communicated to the `intersect()` function for the data structure, so that e.g. Any-Hit traversal benefits from early exit potential and Multi-Hit traversal returns an array of hit records. For this to come into effect, the user has to call the traversal method with the acceleration data structure itself as primitive type:
+When accelerating ray / object traversal e.g. [by using bounding volume hierarchies](Acceleration-data-structures-and-traversal), the traversal query type (Closest-Hit, Any-Hit, Multi-Hit) is automatically communicated to the `intersect()` function for the data structure, so that Any-Hit traversal benefits from early exit potential and Multi-Hit traversal returns an array of hit records. For this to come into effect, the user has to call the traversal method with the acceleration data structure itself as primitive type:
 
 ```C++
 //---------------------------------------------------------
