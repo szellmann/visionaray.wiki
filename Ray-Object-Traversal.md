@@ -17,7 +17,7 @@ An additional query type, which is however not implemented by the Visionaray API
 Implementation
 --------------
 
-Ray / object traversal in Visionaray is implemented in terms of three template functions: `closest_hit()`, `any_hit()`, and `multi_hit()`. The following code listings show exemplary how the three template functions may be used. The traversal functions are passed random-access iterators to the first element and one element past the last element in a list of geometric primitives, which may e.g. be setup as follows.
+Ray / object traversal in Visionaray is implemented in terms of three template functions: `closest_hit()`, `any_hit()`, and `multi_hit()`. The following code listings show exemplarily how the three template functions may be used. The traversal functions are passed random-access iterators to the first element and one element past the last element in a list of geometric primitives, which may e.g. be setup as follows.
 
 ```C++
 
@@ -153,7 +153,7 @@ auto hit_recs = multi_hit<16>(
 
 ### Customize Ray / Object Traversal
 
-Ray / object traversal can be customized in several ways. The most natural way for the user to customize traversal is by providing her own geometric primitive type with a custom [intersect()](intersect()) overload and optionally a custom [hit_record](hit_record). The traversal functions internally use the following control flow (exemplary outlined using the `closest_hit()` function) to determine intersections and update the traversal result.
+Ray / object traversal can be customized in several ways. The most natural way for the user to customize traversal is by providing her own geometric primitive type with a custom [intersect()](intersect()) overload and optionally a custom [hit_record](hit_record). The traversal functions internally use the following control flow (exemplarily outlined using the `closest_hit()` function) to determine intersections and update the traversal result.
 
 ```C++
 HitRecord closest_hit(Ray ray, Primitive first, Primitive last)
