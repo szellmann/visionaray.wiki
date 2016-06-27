@@ -47,7 +47,7 @@ ray.dir = ...;
 
 ### Closest-Hit
 
-With a randomly iterable container, the Closest-Hit query can be performed. Inside the `closest_hit()` function, [intersect()](intersect()) will be called several times. The `closest_hit()` function's return type is the same as the return type of the respective `intersect()` function. `intersect()`, when being called with a ray or ray packet as first parameter, and with a basic_triangle as second parameter, will return a general-primitive [hit_record](hit_record), and so will `closest_hit()`.
+The Closest-Hit query can be performed with any randomly iterable container. Inside the `closest_hit()` function, [intersect()](intersect()) will be called several times. The `closest_hit()` function's return type is the same as the return type of the respective `intersect()` function. `intersect()`, when being called with a ray or ray packet as first parameter, and with a basic_triangle as second parameter, will return a general-primitive [hit_record](hit_record), and so will `closest_hit()`.
 
 ```C++
 
