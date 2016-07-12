@@ -14,7 +14,7 @@ Texture objects are template classes that provide storage for the texture image 
 The following listing shows how to allocate storage for a 2-D image texture that is hosted on the CPU and that stores fixed point unsigned normalized float texels (values in the range [0.0..1.0]) with 8-bit precision.
 
 ```C++
-typedef texture<unorm<8>, NormalizedFloat, 2> texture_t;
+typedef texture<unorm<8>, 2> texture_t;
 
 texture_t tex(256, 256);     // Alloc storage for 256x256 pixels.
 tex.set_data( some_array );  // Deep copy image data to texture.
@@ -23,7 +23,7 @@ tex.set_filter_mode(Linear); // Linear interpolation.
 tex.set_address_mode(Clamp); // Handle out-of-range texture coordinates.
 ```
 
-The texture allocated above provides storage for an image with 256 x 256 pixels, where each pixel stores a single color channel (e.g. for luminance or depth) with 8-bit precision. The first template parameter determines the data storage type, while the second template parameter determines how the data will be interpreted (either as normalized floats (```NormalizedFloat```) in the interval [0.0..1.0], or in the case that the data is stored with 32-bit floating point precision, with its real floating point value (```ElementType```)).
+The texture allocated above provides storage for an image with 256 x 256 pixels, where each pixel stores a single color channel (e.g. for luminance or depth) with 8-bit precision. The first template parameter determines the data storage type and the second template parameter determines the dimensions of the texture. By setting up the texture with the special type `unorm<8>`, reading from the texture will yield values in the interval [0.0..1.0] that are stored with 8-bit precision.
 
 When accessing the texture, reconstruction with bilinear interpolation will be performed. The texture address mode determines how out-of-range texture accesses are handled (i.e. when accessing the texture with a (normalized) texture coordinate that is lower than 0 or greater than 1). In this case, texture coordinates will be clamped to the interval [0.0..1.0]. Alternative texture address modes are ```Wrap``` and ```Mirror```, which wrap or mirror the texture, respectively.
 
@@ -37,7 +37,7 @@ The following listing shows how to setup a reference to an array with 3-D (stack
 
 ```C++
 typedef vector<4, float> RGBA;
-typedef texture_ref<RGBA, ElementType, 3> texture_t;
+typedef texture_ref<RGBA, 3> texture_t;
 
 RGBA data[64 * 64 * 64];         // Array with texture data.
 
@@ -60,9 +60,9 @@ Texture access from within a user written kernel is performed using the texturin
 
 // Some typedefs ------------------------------------------
 
-typedef texture<float, ElementType, 1> texture1D_t;
-typedef texture<float, ElementType, 2> texture2D_t;
-typedef texture<float, ElementType, 3> texture3D_t;
+typedef texture<float, 1> texture1D_t;
+typedef texture<float, 2> texture2D_t;
+typedef texture<float, 3> texture3D_t;
 
 
 // Setup a 1-D texture ------------------------------------
