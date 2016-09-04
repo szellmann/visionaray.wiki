@@ -92,6 +92,9 @@ Params make_sched_params(
 ### cuda_sched
 > We are still working on this, so please check back soon.
 
+### Render targets for use with schedulers
+> We are still working on this, so please check back soon.
+
 Using Built-In Kernels
 ----------------------
 > We are still working on this, so please check back soon.
