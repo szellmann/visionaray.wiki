@@ -5,7 +5,8 @@
 * [Troubleshooting](Troubleshooting)
 * [Developer Guide](Developer-guide)
   * [Scheduler and Kernel Concept](Scheduler-and-Kernel-Concept)
-  * [Built-in Schedulers and Kernels](Built in schedulers and kernels)
+  * [Render Targets](Render-Targets)
+  * [Built-in Schedulers, Kernels and Render Targets](Built in schedulers and kernels)
   * SIMD Math Library and Ray Packets
   * [Ray / Object Traversal](Ray-Object-Traversal)
   * Pixel sampling with primary rays
