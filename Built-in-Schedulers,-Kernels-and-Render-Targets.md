@@ -1,4 +1,4 @@
-**Content of this page:** Brief and detailed descriptions of how to configure and use built-in schedulers and kernels.
+**Content of this page:** Brief and detailed descriptions of how to configure and use built-in schedulers and kernels with the corresponding render targets.
 
 > **Note that the current version of Visionaray is an early preview. At this stage, the framework, including the API, are likely to undergo frequent changes.**
 
