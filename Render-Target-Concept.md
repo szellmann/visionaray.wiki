@@ -152,7 +152,8 @@ The following pixel format constants for colors are currently supported by Visio
     </td>
     <td valign="top">
         [red|green|blue] integer values in the range from [0..255] stored with 8-bit precision.<br />
-        Corresponding C++ type: vector<3, unorm< 8>>.
+        <br />
+        C++ type: vector<3, unorm< 8>>.
     </td>
   </tr>
 <tr>
@@ -161,7 +162,8 @@ The following pixel format constants for colors are currently supported by Visio
     </td>
     <td valign="top">
         [red|green|blue|alpha] integer values in the range from [0..255] stored with 8-bit precision.<br />
-        Corresponding C++ type: vector<4, unorm< 8>>.
+        <br />
+        C++ type: vector<4, unorm< 8>>.
     </td>
   </tr>
   <tr>
@@ -171,7 +173,8 @@ The following pixel format constants for colors are currently supported by Visio
     </td>
     <td valign="top">
         Clamped [red|green|blue] values stored with 32-bit floating point precision, clamped to the interval [0.0..1.0].<br />
-        Corresponding C++ type: vec3.
+        <br />
+        C++ type: vec3.
     </td>
   </tr>
   <tr>
@@ -180,7 +183,8 @@ The following pixel format constants for colors are currently supported by Visio
     </td>
     <td valign="top">
         Clamped [red|green|blue|alpha] values stored with 32-bit floating point precision, clamped to the interval [0.0..1.0].<br />
-        Corresponding C++ type: vec4.
+        <br />
+        C++ type: vec4.
     </td>
   </tr>
 </table>
