@@ -138,3 +138,73 @@ Render targets may require custom state being set up before being able to store 
 Render targets will populate the color and depth buffer based on the [pixel sampler type (TODO: link)](todo) that is associated with them. Depending on the pixel sampler type, the color and depth buffer may either be overwritten, or incoming color and depth values may be blended on top of the buffers. It is the application programmer's responsibility to clear the buffers appropriately with the functions `clear_color_buffer()` (taking a clamped RGBA color in PF_RGBA32F format) and `clear_depth_buffer()` (taking a clamped depth value in 32-bit floating point format).
 
 > **NOTE:**  `clear_color_buffer()` and `clear_depth_buffer()` may not be called in between calls to `begin_frame()` and `end_frame()`.
+
+<a name="pf"></a>
+List of Pixel Format Constants
+------------------------------
+
+The following pixel format constants for colors are currently supported by Visionaray render targets.
+
+<table border="0">
+  <tr>
+    <td width=280>
+        PF_RGB8
+    </td>
+    <td valign="top">
+        [red|green|blue] integer values in the range from [0..255] stored with 8-bit precision.<br />
+        Corresponding C++ type: vector<3, unorm< 8>>.
+    </td>
+  </tr>
+<tr>
+    <td width=280>
+        PF_RGBA8
+    </td>
+    <td valign="top">
+        [red|green|blue|alpha] integer values in the range from [0..255] stored with 8-bit precision.<br />
+        Corresponding C++ type: vector<4, unorm< 8>>.
+    </td>
+  </tr>
+  <tr>
+  <tr>
+    <td width=280>
+        PF_RGB32F
+    </td>
+    <td valign="top">
+        Clamped [red|green|blue] values stored with 32-bit floating point precision, clamped to the interval [0.0..1.0].<br />
+        Corresponding C++ type: vec3.
+    </td>
+  </tr>
+  <tr>
+    <td width=280>
+        PF_RGBA32F
+    </td>
+    <td valign="top">
+        Clamped [red|green|blue|alpha] values stored with 32-bit floating point precision, clamped to the interval [0.0..1.0].<br />
+        Corresponding C++ type: vec4.
+    </td>
+  </tr>
+</table>
+
+
+The following pixel format constants for depth values are currently supported by Visionaray render targets.
+
+<table border="0">
+  <tr>
+    <td width=280>
+        PF_DEPTH24_STENCIL8
+    </td>
+    <td valign="top">
+        Packed depth (24-bit) and stencil buffer (8-bit) value. The stencil buffer bits are ignored by the built-in render targets.<br />
+        Corresponding C++ type: unsigned int.
+    </td>
+  </tr>
+  <tr>
+    <td width=280>
+        PF_DEPTH32F
+    </td>
+    <td valign="top">
+        Clamped depth value stored with 32-bit floating point precision, clamped to the interval [0.0..1.0].<br />
+        Corresponding C++ type: float.
+    </td>
+  </tr>
+</table>
