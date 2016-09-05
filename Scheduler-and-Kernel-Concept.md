@@ -58,7 +58,7 @@ auto kernel3 = [](ray r) -> visionaray::vec4
 };
 ```
 
-Before the programmer may call ```frame()```, the scheduler must be initialized with a few simple parameters so that it can generate primary rays (i.e. rays that originate at a virtual camera position and are headed towards the location of the image plane in world space) and store the traversal result (e.g. colors, normals, or depth information) in a virtual or hardware buffer.
+Before the programmer may call ```frame()```, the scheduler must be initialized with a few simple parameters so that it can generate primary rays (i.e. rays that originate at a virtual camera position and are headed towards the location of the image plane in world space) and store the traversal result (e.g. colors, normals, or depth information) in a virtual or hardware buffer (cf. [the documentation for the render target concept](Render-Target-Concept)).
 
 ```C++
 //---------------------------------------------------------
