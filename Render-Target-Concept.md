@@ -213,4 +213,14 @@ The following pixel format constants for depth values are currently supported by
         C++ type: float.
     </td>
   </tr>
+  <tr>
+    <td width=280>
+        PF_UNSPECIFIED
+    </td>
+    <td valign="top">
+        Unspecified depth type.
+        <br />
+        C++ type: <empty>.
+    </td>
+  </tr>
 </table>
