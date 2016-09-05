@@ -220,7 +220,8 @@ The following pixel format constants for depth values are currently supported by
     <td valign="top">
         Unspecified depth type.
         <br />
-        C++ type: <empty>.
+        <br />
+        C++ type: [empty].
     </td>
   </tr>
 </table>
