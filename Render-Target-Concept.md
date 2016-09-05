@@ -101,7 +101,7 @@ public:
 };
 ```
 
-Visionaray render targets store color and depth images whose type is identified by pixel format constants (see [the section on pixel formats](#pf) for a list of applicable values. Pixel format constants and their corresponding pixel formats have a storage type defined with them, that can be deduced by the traits class template `pixel_traits` in the following way.
+Visionaray render targets store color and depth images whose type is identified by pixel format constants (see [the section on pixel formats](#pf) for a list of applicable values). Pixel format constants and their corresponding pixel formats have a storage type defined with them, that can be deduced by the traits class template `pixel_traits` in the following way.
 
 ```C++
 
