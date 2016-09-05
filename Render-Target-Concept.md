@@ -5,7 +5,7 @@
 Rationale
 ---------
 
-Render targets provide abstract storage for color and depth images resulting from ray tracing. Render targets may optionally provide means to display those images to the screen. Render targets interoperate with [schedulers](Scheduler-and-Kernel-Concept) to provide an abstract interface to the hardware. While schedulers allow for kernel execution on multi-threaded hardware or on an accelerator, render targets provide cross-platform means to store, access, and display ray tracing results.
+Render targets provide abstract storage for color and depth images resulting from ray tracing. Color and depth images have a consecutive storage representation that is compatible with C++ random access iterator semantics. Render targets may optionally provide means to display those images to the screen. Render targets interoperate with [schedulers](Scheduler-and-Kernel-Concept) to provide an abstract interface to the hardware. While schedulers allow for kernel execution on multi-threaded hardware or on an accelerator, render targets provide cross-platform means to store, access, and display ray tracing results.
 
 Interface
 ---------
