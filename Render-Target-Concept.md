@@ -24,8 +24,8 @@ public:
     // Render target reference type.
     // CF := color format
     // DF := depth format
-    // See the section on pixel formats below
-    // for a list of supported formats.
+    // See the section on pixel format constants
+    // below for a list of supported formats.
     typedef render_target_ref<CF, DF> ref_type;
 
     // Type that can store a single color value.
