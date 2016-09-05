@@ -199,7 +199,8 @@ The following pixel format constants for depth values are currently supported by
     </td>
     <td valign="top">
         Packed depth (24-bit) and stencil buffer (8-bit) value. The stencil buffer bits are ignored by the built-in render targets.<br />
-        Corresponding C++ type: unsigned int.
+        <br />
+        C++ type: unsigned int.
     </td>
   </tr>
   <tr>
@@ -208,7 +209,8 @@ The following pixel format constants for depth values are currently supported by
     </td>
     <td valign="top">
         Clamped depth value stored with 32-bit floating point precision, clamped to the interval [0.0..1.0].<br />
-        Corresponding C++ type: float.
+        <br />
+        C++ type: float.
     </td>
   </tr>
 </table>
