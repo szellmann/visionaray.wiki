@@ -72,7 +72,7 @@ By default, Visionaray is installed to /usr/local. You can influence this by set
 
 ### <a name="build-cuda"></a>Building with NVIDIA CUDA support
 
-When compiled with NVIDIA CUDA support enabled, the Visionaray viewer application as well as the Visionaray OpenCOVER plugin may benefit from GPU acceleration on NVIDIA GPUs. NVIDIA CUDA builds can be enabled by adjusting the cmake variable ```VSNRAY_ENABLE_CUDA``` in the build directory. This can e.g. be accomplished by additionally passing ```-DVSNRAY_ENABLE_CUDA=ON``` to the cmake command, by editing the variable in the file ```CMakeCache.txt``` in the build directory, or by using a CMake application such as the CMake GUI or ccmake.
+When compiled with NVIDIA CUDA support enabled, the Visionaray viewer application and some [example programs](More-examples) may benefit from GPU acceleration on NVIDIA GPUs. NVIDIA CUDA builds can be enabled by adjusting the cmake variable ```VSNRAY_ENABLE_CUDA``` in the build directory. This can e.g. be accomplished by additionally passing ```-DVSNRAY_ENABLE_CUDA=ON``` to the cmake command, by editing the variable in the file ```CMakeCache.txt``` in the build directory, or by using a CMake application such as the CMake GUI or ccmake.
 
 Legacy support for NVIDIA CUDA has low priority with Visionaray, the API is typically tested against the latest versions of NVIDIA CUDA.
 
