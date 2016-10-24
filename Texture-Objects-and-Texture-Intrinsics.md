@@ -17,7 +17,7 @@ The following listing shows how to allocate storage for a 2-D image texture that
 typedef texture<unorm<8>, 2> texture_t;
 
 texture_t tex(256, 256);     // Alloc storage for 256x256 pixels.
-tex.set_data( some_array );  // Deep copy image data to texture.
+tex.reset( some_array );     // Deep copy image data to texture.
 tex.set_filter_mode(Linear); // Linear interpolation.
                              // Choose from [Nearest|Linear|BSpline|CSpline].
 tex.set_address_mode(Clamp); // Handle out-of-range texture coordinates.
@@ -42,7 +42,7 @@ typedef texture_ref<RGBA, 3> texture_t;
 RGBA data[64 * 64 * 64];         // Array with texture data.
 
 texture_t volume(64, 64, 64);    // No storage allocated here.
-volume.set_data( data );         // Now just store a pointer.
+volume.reset( data );            // Now just store a pointer.
 volume.set_filter_mode(Nearest); // Just like before.
 volume.set_address_mode(Mirror);
 ```
