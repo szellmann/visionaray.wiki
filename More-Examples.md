@@ -11,7 +11,7 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
 <img src="https://github.com/szellmann/visionaray/wiki/img/texture3d-example.png" alt="3D texture example" width="256" height="256" />
     </td>
     <td valign="top">
-      <b>Ambient Occlusion Example</b>
+      <b>3D Texture Example</b>
       <ul>
         <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/texture3d">Source Code</a></li>
         <li>Shows how to use the builtin path tracing kernel with 3D textures.</li>
