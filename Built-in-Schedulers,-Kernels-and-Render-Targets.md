@@ -47,7 +47,7 @@ void Scheduler::frame(Kernel k, Params p, unsigned frame_num = 0);
 Schedulers are parameterized with data to obtain the viewing configuration from, and with a ```render_target``` that provides storage and custom functionality for the ray tracing result. The built-in schedulers can derive the viewing configuration from two types of input:
 
 - Camera matrices (projection and viewing transform).
-- A virtual camera set up using the built-in type ```visionaray::camera```.
+- A virtual camera set up using the built-in type ```visionaray::pinhole_camera```.
 
 In addition to that, a mutable reference to a render target must be provided as a scheduler parameter.
 
@@ -68,17 +68,17 @@ Params make_sched_params(
 
 //---------------------------------------------------------
 
-// Get primary rays from visionaray::camera:
+// Get primary rays from visionaray::pinhole_camera:
 
 Params make_sched_params(
-        visionaray::camera cam,
-        RenderTarget&      rendertarget
+        visionaray::pinhole_camera cam,
+        RenderTarget&              rendertarget
         );
 ```
 
 ```Params``` is a generic struct containing the parameters. Its type is not easily deducible by the developer.
 
-> **NOTE:** Deducing the viewing configuration from a ```visionaray::camera```, which implements a (perspective) pinhole camera model, can result in slightly better rendering performance because primary rays can be interpolated. Providing matrix transforms for perspective projection ("projection matrix") and for the viewing transform ("view matrix") incurs a slight overhead because two matrix multiplications must be performed for each primary ray. Being able to obtain the viewing configuration from two matrices is however more flexible because the projection type is not limited to the perspective model.
+> **NOTE:** Deducing the viewing configuration from a ```visionaray::pinhole_camera```, which implements a (perspective) pinhole camera model, can result in slightly better rendering performance because primary rays can be interpolated. Providing matrix transforms for perspective projection ("projection matrix") and for the viewing transform ("view matrix") incurs a slight overhead because two matrix multiplications must be performed for each primary ray. Being able to obtain the viewing configuration from two matrices is however more flexible because the projection type is not limited to the perspective model.
 
 ### Optional scheduler parameters
 > We are still working on this, so please check back soon.
