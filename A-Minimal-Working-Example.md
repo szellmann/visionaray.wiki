@@ -5,6 +5,7 @@
 The following block of code extends the "Hello World" example shown [before](Home) to a minimal working example that can be compiled and run. However, the example does nothing useful in particular but to initialize an array of floating points with 40,000 times the value "1.0".
 
 ```C++
+#include <visionaray/math/math.h>
 #include <visionaray/pinhole_camera.h>
 #include <visionaray/scheduler.h>
 #include <visionaray/simple_buffer_rt.h>
