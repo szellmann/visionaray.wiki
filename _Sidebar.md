@@ -5,6 +5,7 @@
 * [Troubleshooting](Troubleshooting)
 * [Developer Guide](Developer-guide)
   * [Scheduler and Kernel Concept](Scheduler-and-Kernel-Concept)
+  * Camera Concept
   * [Render Target Concept](Render-Target-Concept)
   * [Built-in Schedulers, Kernels and Render Targets](Built-in-Schedulers,-Kernels-and-Render-Targets)
   * SIMD Math Library and Ray Packets
