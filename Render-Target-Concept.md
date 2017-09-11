@@ -44,15 +44,15 @@ public:
 
     // Return the width in pixels of the color and depth
     // images stored by the render target.
-    std::size_t width() const;
+    int width() const;
 
     // Return the height in pixels of the color and depth
     // images stored by the render target.
-    std::size_t height() const;
+    int height() const;
 
     // Resize the color and depth images stored by the
     // render target.
-    void resize(std::size_t w, std::size_t h);
+    void resize(int w, int h);
 
     // Return a pointer to the first element of the color
     // buffer.
