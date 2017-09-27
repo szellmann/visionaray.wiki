@@ -103,7 +103,7 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
   </tr>
   <tr>
     <td width=280>
-<img src="https://github.com/szellmann/visionaray/wiki/img/cuda-unified-memory-example.png" alt="CUDA unified memory example" width="256" height="256" />
+<img src="https://github.com/szellmann/visionaray/wiki/img/cuda-unified-memory-example.png" alt="CUDA unified memory example" width="128" height="128" />
     </td>
     <td valign="top">
       <b>CUDA Unified Memory Example</b>
