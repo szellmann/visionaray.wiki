@@ -108,7 +108,7 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
     <td valign="top">
       <b>CUDA Unified Memory Example</b>
       <ul>
-        <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/cuda_unified_memory_example">Source Code</a></li>
+        <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/cuda_unified_memory">Source Code</a></li>
         <li>Shows how use cuda_managed_vector&lt;T&gt; to store data in CUDA unified memory.</li>
        </ul>
     </td>
