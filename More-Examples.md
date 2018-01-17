@@ -110,7 +110,7 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
       <ul>
         <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/smallpt">Source Code</a></li>
         <li><a href="https://medium.com/@stefanzellmann/porting-smallpt-with-visionaray-b1e2a755e6f8">Tutorial on medium.com</a></li>
-        <li>Shows how to compile time polymorphism to support multiple materials.</li>
+        <li>Shows how to use compile time polymorphism to support multiple materials.</li>
         <li>Can be compiled to render with either single precision or double precision support.</li>
        </ul>
     </td>
@@ -123,7 +123,7 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
       <b>CUDA Unified Memory Example</b>
       <ul>
         <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/cuda_unified_memory">Source Code</a></li>
-        <li>Shows how use cuda_managed_vector&lt;T&gt; to store data in CUDA unified memory.</li>
+        <li>Shows how to use cuda_managed_vector&lt;T&gt; to store data in CUDA unified memory.</li>
        </ul>
     </td>
   </tr>
