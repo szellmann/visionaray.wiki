@@ -109,6 +109,9 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
       <b>Smallpt Example</b>
       <ul>
         <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/smallpt">Source Code</a></li>
+        <li><a href="https://medium.com/@stefanzellmann/porting-smallpt-with-visionaray-b1e2a755e6f8">Tutorial on medium.com</a></li>
+        <li>Shows how to compile time polymorphism to support multiple materials.</li>
+        <li>Can be compiled to render with either single precision or double precision support.</li>
        </ul>
     </td>
   </tr>
