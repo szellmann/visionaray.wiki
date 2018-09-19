@@ -25,7 +25,7 @@ warning: rvalue references are a C++11 extension [-Wc++11-extensions]
 ...
 error: 'auto' not allowed in function return type
 ```
-**A:** Enable support for C++-11 compilation by appending ```-std=c++11``` to the cmake variable ```CMAKE_CXX_FLAGS``` in the file ```CMakeCache.txt``` in the build directory.
+**A:** Enable support for C++11 compilation by appending ```-std=c++11``` to the cmake variable ```CMAKE_CXX_FLAGS``` in the file ```CMakeCache.txt``` in the build directory.
 
 --
 
@@ -48,7 +48,7 @@ boost/fusion/adapted/struct/define_struct.hpp:34:9: note: expanded from macro 'B
 ...
 error: identifier "nullptr" is undefined
 ```
-**A:** CMake probably detected a local NVIDIA CUDA installation. NVIDIA CUDA builds are enabled by default. Either disable NVIDIA CUDA builds by adjusting the cmake variable ```VSNRAY_ENABLE_CUDA``` in the file ```CMakeCache.txt``` in the build directory, or pass compiler flags to nvcc to compile in C++-11 mode. For more information on this, see the [Building with NVIDIA CUDA support section](Getting-started#build-cuda) in the [Getting Started Guide](Getting-started).
+**A:** CMake probably detected a local NVIDIA CUDA installation. NVIDIA CUDA builds are enabled by default. Either disable NVIDIA CUDA builds by adjusting the cmake variable ```VSNRAY_ENABLE_CUDA``` in the file ```CMakeCache.txt``` in the build directory, or pass compiler flags to nvcc to compile in C++11 mode. For more information on this, see the [Building with NVIDIA CUDA support section](Getting-started#build-cuda) in the [Getting Started Guide](Getting-started).
 
 ### General problems with source code builds
 
