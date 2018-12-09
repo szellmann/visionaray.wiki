@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Getting Started](Getting-started)
 * [A Minimal Working Example](A-minimal-working-example)
+* [Visionaray File Format (.vsnray)](File-format)
 * [More Examples](More-examples)
 * [Troubleshooting](Troubleshooting)
 * [Developer Guide](Developer-guide)
