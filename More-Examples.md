@@ -103,6 +103,19 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
   </tr>
   <tr>
     <td width=280>
+<img src="https://github.com/szellmann/visionaray/wiki/img/raytracinginoneweekend-example.png" alt="Ray tracing in one weekend example" width="256" height="256" />
+    </td>
+    <td valign="top">
+      <b>Smallpt Example</b>
+      <ul>
+        <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/raytracinginoneweekend">Source Code</a></li>
+        <li>Based on Peter Shirley's book "Ray Tracing in one Weekend".</li>
+        <li>Shows how to use a BVH of random spheres, and generic materials.</li>
+       </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width=280>
 <img src="https://github.com/szellmann/visionaray/wiki/img/smallpt-example.png" alt="Smallpt example" width="256" height="256" />
     </td>
     <td valign="top">
