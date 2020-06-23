@@ -1,3 +1,5 @@
+> **The documentation on this page does no longer match the way that acceleration data structures are built with Visionaray and is subject to being updated in the future. In the meantime, refer to the file src/viewer/viewer.cpp in the main repository for examples on building BVHs.**
+
 **Content of this page:** This page describes the purpose of, how to generate, and how to traverse ray tracing acceleration data structures.
 
 > **Note that the current version of Visionaray is an early preview. At this stage, the framework, including the API, are likely to undergo frequent changes.**
