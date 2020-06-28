@@ -130,7 +130,7 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
   </tr>
   <tr>
     <td width=280>
-<img src="https://github.com/szellmann/visionaray/wiki/img/jugger-example.png" alt="Juggler example" width="256" height="256" />
+<img src="https://github.com/szellmann/visionaray/wiki/img/juggler-example.png" alt="Juggler example" width="256" height="256" />
     </td>
     <td valign="top">
       <b>CUDA Unified Memory Example</b>
