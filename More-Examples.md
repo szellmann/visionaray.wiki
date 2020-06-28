@@ -130,6 +130,19 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
   </tr>
   <tr>
     <td width=280>
+<img src="https://github.com/szellmann/visionaray/wiki/img/jugger-example.png" alt="Juggler example" width="256" height="256" />
+    </td>
+    <td valign="top">
+      <b>CUDA Unified Memory Example</b>
+      <ul>
+        <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/juggler">Source Code</a></li>
+        <li>Demonstrates the use of dynamic BVHs and BVH refit.</li>
+        <li>Demonstrates how to extend the API with procedural textures.</li>
+       </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width=280>
 <img src="https://github.com/szellmann/visionaray/wiki/img/cuda-unified-memory-example.png" alt="CUDA unified memory example" width="256" height="256" />
     </td>
     <td valign="top">
