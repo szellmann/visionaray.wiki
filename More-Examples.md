@@ -103,6 +103,19 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
   </tr>
   <tr>
     <td width=280>
+<img src="https://github.com/szellmann/visionaray/wiki/img/phantom-example.png" alt="Phantom ray-hair intersector example" width="256" height="256" />
+    </td>
+    <td valign="top">
+      <b>Phantom Ray-Hair Intersector Example</b>
+      <ul>
+        <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/phantom">Source Code</a></li>
+        <li>Demonstrates how to extend Visionaray with custom primitives that can be used with BVHs.</li>
+        <li>Based on the paper "Phantom Ray-Hair Intersector" by Reshetov and Luebke (HGP'18).</li>
+       </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width=280>
 <img src="https://github.com/szellmann/visionaray/wiki/img/raytracinginoneweekend-example.png" alt="Ray tracing in one weekend example" width="256" height="256" />
     </td>
     <td valign="top">
