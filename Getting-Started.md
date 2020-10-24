@@ -107,6 +107,7 @@ The viewer supports the following mouse interaction modes and keyboard shortcuts
 * **Key-1**: Switch to **ray casting** algorithm (default).
 * **Key-2**: Switch to **ray tracing** algorithm.
 * **Key-3**: Switch to **path tracing** algorithm.
+* **Key-4**: Switch to **BVH cost debugging** algorithm.
 * **Key-b**: Toggle displaying outlines of the BVH.
 * **Key-c**: Toggle color space (RGB|sRGB).
 * **Key-h**: Toggle visibility of head up display.
