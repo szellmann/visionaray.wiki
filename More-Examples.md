@@ -156,6 +156,19 @@ The example programs are intended to demonstrate how to use the Visionaray API. 
   </tr>
   <tr>
     <td width=280>
+<img src="https://github.com/szellmann/visionaray/wiki/img/volumetric-pathtracer-example.png" alt="Volumetric pathtracer example" width="256" height="256" />
+    </td>
+    <td valign="top">
+      <b>Volumetric Pathtracer Example</b>
+      <ul>
+        <li><a href="https://github.com/szellmann/visionaray/tree/master/src/examples/volumetric_pathtracer">Source Code</a></li>
+        <li>Based on the "Ray Tracing Inhomogeneous Volumes" RtGem by Matthias Raab.</li>
+        <li>Demonstrates a more complex kernel that uses an RNG and window coordinates to display a background gradiant.</li>
+       </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width=280>
 <img src="https://github.com/szellmann/visionaray/wiki/img/cuda-unified-memory-example.png" alt="CUDA unified memory example" width="256" height="256" />
     </td>
     <td valign="top">
